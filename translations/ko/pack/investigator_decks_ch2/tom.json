@@ -1,203 +1,224 @@
 [
     {
         "code": "60151",
-        "flavor": "\"This uniform means something. I'm reminded of that every time I put it on.\"",
-        "name": "Tommy Muldoon",
-        "subname": "The Officer",
-        "text": "[action] Spend 1 resource, or discard a [[Firearm]] asset you control from play: Play a [[Firearm]] asset from your hand, paying its cost. It enters play with 2 additional ammo on it.\n[elder_sign] effect: +1. Place 1 ammo on an asset you control with uses (ammo).",
-        "traits": "Police.",
-        "back_flavor": "While he was working with the Boston Police Department, Tommy thought there was no such thing as real monsters. When he got loaned out to the sleepy river town of Arkham, he learned he couldn't have been more wrong. That was almost a year ago at this point, and despite still being \"the new guy,\" he's pretty sure he's seen far more out on the beat than anyone else on the force. Now he's working hard to prove he's not a laughingstock to the rest of the police department, all while facing off against half the monsters of Arkham. And he's learned that not all monsters have fangs and tentacles.",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Guardian cards ([guardian]) level 0-5, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Becky, Loose Cannon, 1 random basic weakness."
+        "flavor": "“이 제복은 결코 가볍지 않습니다. 걸칠 때마다 그 의미를 되새기죠.”",
+        "name": "토미 멀둔",
+        "subname": "경관",
+        "text": "[action] 자원을 1개 소비하거나, 플레이 영역에서 당신이 조종하는 [[총]] 자산을 하나 버립니다: 당신의 손에서 [[총]] 자산을 하나 플레이합니다(비용은 지불해야 합니다). 해당 자산은 추가로 탄약이 2발 더 놓인 채로 플레이 영역에 들어옵니다.\n[elder_sign] 효과: +1. 당신이 조종하는 자산 중, “사용(탄약)” 기능을 갖는 자산 하나에 탄약을 1발 놓습니다.",
+        "traits": "경찰.",
+        "back_flavor": "토미가 아컴에 온 지 벌써 1년 가까이 되었음에도, 토미는 여전히 “굴러들어온 신참” 취급을 받고 있다. 그러나 토미는 아컴 경찰서의 누구보다도 순찰 중에 많은것을 목격했다고 확신한다. 이제 토미는 동료 경찰의 비웃음을 사지 않기 위해 고군분투하며, 아컴을 배회하는 온갖 괴물과 맞선다. 그 과정에서 한 가지 사실을 더 깨닫게 되었으니, 모든괴물이 송곳니와 촉수를 달고 있는 건 아니라는 것이었다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0–5 수호자 카드([guardian]), 레벨 0–5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): 베키, 돌발 행동, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "60152",
-        "name": "Becky",
-        "subname": "Custom Marlin Model 1894",
-        "text": "Tommy Muldoon deck only. Uses (2 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +2 [combat] and deal +1 damage for this attack.\n[reaction] When you trigger the above [action] ability, exhaust Becky: This attack ignores the aloof and retaliate keywords.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand x2"
+        "name": "베키",
+        "subname": "커스텀 마를린 모델 1894",
+        "text": "토미 멀둔 덱 전용. 사용(탄약 2발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +2 [combat]을 얻고 +1 피해를 줍니다.\n[reaction] 당신이 위의 [action] 기능을 격발할 때, ‘베키’를 소진합니다: 이번 공격은 ‘냉담한’과 ‘보복’ 키워드를 무시합니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손 x2"
     },
     {
         "code": "60153",
-        "flavor": "\"You're outta line, Muldoon!\"",
-        "name": "Loose Cannon",
-        "text": "<b>Revelation</b> - You must either discard each [[Firearm]] asset you control or lose 5 resources.",
-        "traits": "Flaw."
+        "flavor": "“멀둔, 자네 지금 선 넘었어!”",
+        "name": "돌발 행동",
+        "text": "<b>폭로</b> - 당신은 자신이 조종하는 [[총]] 자산을 모두 버리거나 자원을 5개 잃어야 합니다.",
+        "traits": "결함."
     },
     {
         "code": "60154",
-        "name": "Overconfident",
-        "text": "<b>Revelation</b> - Put Overconfident into play in your threat area.\n<b>Forced</b> - After you fail a skill test: Take 1 damage.\n[action][action]: Discard Overconfident.",
-        "traits": "Flaw."
+        "name": "자기과신",
+        "text": "<b>폭로</b> - ‘자기과신’을 플레이 영역 중 당신의 위협 영역에 둡니다.\n<b>강제</b> - 당신이 능력 테스트에 실패한 후: 피해를 1 받습니다.\n[action][action]: ‘자기과신’을 버립니다.",
+        "traits": "결함."
+    },
+    {
+        "code": "60155",
+        "name": "M1911",
+        "text": "사용(탄약 4발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻고 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손"
     },
     {
         "code": "60156",
-        "flavor": "\"Good boy, Saxon.\"",
-        "name": "Police Dog",
-        "text": "[fast] During an attack or investigation at your location, exhaust Police Dog: The performing investigator gets +1 skill value for this test.",
-        "traits": "Ally. Creature. Police.",
-        "slot": "Ally"
+        "flavor": "“잘했어, 색슨.”",
+        "name": "경찰견",
+        "text": "[fast] 당신이 위치한 장소에서의 공격 또는 조사 동안, ‘경찰견’을 소진합니다: 능력 테스트를 수행하는 조사자는 이번 테스트에서 +1 능력값을 얻습니다.",
+        "traits": "조력자. 생물. 경찰.",
+        "slot": "조력자"
     },
     {
         "code": "60157",
-        "flavor": "Too eager to be cautious, too naive to know better.",
-        "name": "Rookie Cop",
-        "text": "Rookie Cop may be assigned damage and/or horror dealt to other investigators at your location.\n[reaction] When Rookie Cop is defeated: Discover 1 clue at your location.",
-        "traits": "Ally. Police.",
-        "slot": "Ally"
+        "flavor": "신중하기엔 너무 의욕이 넘치고, 세상 물정을 알기엔 너무 순진하다.",
+        "name": "신참 경찰",
+        "text": "당신이 위치한 장소에 있는 다른 조사자가 받는 피해 그리고/또는 공포를 ‘신참 경찰’에 할당해도 됩니다.\n[reaction] ‘신참 경찰’이 쓰러질 때: 당신이 위치한 장소에서 단서를 1개 발견합니다.",
+        "traits": "조력자. 경찰.",
+        "slot": "조력자"
     },
     {
         "code": "60158",
-        "flavor": "It's mostly for show, but handy when you need it.",
-        "name": "Service Revolver",
-        "text": "Uses (3 ammo).\n[reaction] After an enemy attacks you, spend 1 ammo: <b>Fight</b> ([combat]). This attack targets that enemy. You get +1 [combat] and deal +1 damage for this attack.",
-        "traits": "Item. Weapon. Firearm. Police.",
-        "slot": "Hand"
+        "flavor": "대개 기선 제압용이기는 하지만, 필요하다면 제 몫을 다할 수 있다.",
+        "name": "제식 리볼버",
+        "text": "사용(탄약 3발).\n[reaction] 적 하나가 당신을 공격한 후, 탄약을 1발 소비합니다: <b>전투</b>([combat]). 해당 적을 대상으로 공격합니다. 당신은 이번 공격에서 +1 [combat]을 얻고 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총. 경찰.",
+        "slot": "손"
     },
     {
         "code": "60159",
-        "name": "Protective Vest",
-        "text": "[reaction] After you play Protective Vest: Search the top 6 cards of your deck for a [[Firearm]] or [[Upgrade]] card and add it to your hand. Shuffle your deck.",
-        "traits": "Item. Armor.",
-        "slot": "Body"
+        "name": "방호 조끼",
+        "text": "[reaction] 당신이 ‘방호 조끼’를 플레이한 후: 당신의 덱 맨 위 카드 6장 중에서 [[총]] 또는 [[향상]] 카드를 하나 찾아서 당신의 손으로 가져옵니다. 당신의 덱을 섞습니다.",
+        "traits": "물품. 방어구.",
+        "slot": "신체"
     },
     {
         "code": "60160",
-        "name": "\"Make 'em sing\"",
-        "text": "<b>Parley.</b> Choose an enemy at your location and test [combat] (X), where X is that enemy's remaining health. If you succeed, automatically evade that enemy and discover 1 clue at your location.",
-        "traits": "Tactic."
+        "name": "“전부 불어”",
+        "text": "<b>협상</b>. 당신이 위치한 장소에 있는 적을 하나 선택하고 [combat] (X)을 테스트합니다. X는 해당 적의 남은 체력입니다. 성공하면, 해당 적을 자동 회피하고 당신이 위치한 장소에서 단서를 1개 발견합니다.",
+        "traits": "전술."
     },
     {
         "code": "60161",
-        "name": "Bounty",
-        "text": "Fast. Play after an enemy at your location is defeated.\nInvestigators at your location gain a total of X resources, distributed as your wish. X is that enemy's printed health (to a maximum of 6).",
-        "traits": "Fortune."
+        "name": "현상금",
+        "text": "신속. 당신이 위치한 장소에 있는 적 하나가 쓰러진 후 플레이할 수 있습니다.\n당신이 위치한 장소에 있는 조사자들은 자원을 도합 X개 획득합니다(누가 자원을 얼마나 획득할지는 당신이 결정합니다). X는 해당 적의 인쇄된 체력입니다(최대 6).",
+        "traits": "행운."
     },
     {
         "code": "60162",
-        "name": "Custom Grip",
-        "text": "Fast. Play only during your turn.\nAttach to a [[Firearm]] asset you control.\n[fast] During your turn, except during an action, discard Custom Grip: Return attached asset to your hand. You may play a [[Firearm]] asset from your hand <i>(paying its cost)</i>.",
-        "traits": "Upgrade."
+        "name": "맞춤형 손잡이",
+        "text": "신속. 당신의 차례 동안에만 플레이할 수 있습니다.\n당신이 조종하는 [[총]] 자산 하나에 부착합니다.\n[fast] 당신의 차례 동안(행동 도중이 아닌 경우에 한하여), ‘맞춤형 손잡이’를 버립니다: 부착된 자산을 당신의 손으로 되돌립니다. 당신은 자신의 손에서 [[총]] 자산 하나를 플레이해도 됩니다(비용은 지불해야 합니다).",
+        "traits": "향상."
     },
     {
         "code": "60163",
-        "name": "Iron Sights",
-        "text": "Fast. Play only during your turn.\nAttach to a [[Firearm]] asset you control.\n[action] Exhaust Iron Sights: You get +3 skill value the next time you fight using attached asset this turn. This action does not provoke attacks of opportunity.",
-        "traits": "Item. Upgrade."
+        "name": "가늠쇠",
+        "text": "신속. 당신의 차례 동안에만 플레이할 수 있습니다.\n당신이 조종하는 [[총]] 자산 하나에 부착합니다.\n[action] ‘가늠쇠’를 소진합니다: 부착된 자산을 사용하는 이번 차례 당신의 다음 전투 한 번에 한해, 당신은 +3 능력값을 얻습니다. 이 행동은 틈새 공격을 유발하지 않습니다.",
+        "traits": "물품. 향상."
     },
     {
         "code": "60164",
-        "flavor": "At your peak.",
-        "name": "Physical Fitness",
-        "text": "<b>Move.</b> After this move, heal 2 damage.",
-        "traits": "Spirit."
+        "flavor": "그야말로 최상의 상태지.",
+        "name": "강인한 체력",
+        "text": "<b>이동</b>. 이번 이동이 끝난 후, 피해를 2 회복합니다.",
+        "traits": "영혼."
     },
     {
         "code": "60165",
-        "name": "Restrained",
-        "text": "Fast. Play after a non-[[Elite]] enemy attacks you.\nAutomatically evade that enemy and attach Restrained to it. Attached enemy cannot ready.\n<b>Forced</b> - When the round ends, if attached enemy is not a [[Humanoid]]: Discard Restrained.",
-        "traits": "Tactic."
+        "name": "구속",
+        "text": "신속. 비[[정예]] 적 하나가 당신을 공격한 후 플레이할 수 있습니다.\n해당 적을 자동 회피하고, 해당 적에게 ‘구속’을 부착합니다. 부착된 적은 준비 상태가 될 수 없습니다.\n<b>강제</b> - 라운드가 끝날 때, 부착된 적이 [[인간형]]이 아니라면: ‘구속’을 버립니다.",
+        "traits": "전술."
     },
     {
         "code": "60166",
-        "flavor": "\"Well, look at that. Who do we have here?\"",
-        "name": "Stakeout",
-        "text": "<b>Investigate</b> ([intellect]). You get +2 [intellect] for this investigation. If you succeed, heal 1 horror.",
-        "traits": "Tactic."
+        "flavor": "“아니, 저것 좀 봐. 이게 누구실까?”",
+        "name": "잠복근무",
+        "text": "<b>조사</b>([intellect]). 당신은 이번 조사에서 +2 [intellect]을 얻습니다. 성공하면, 공포를 1 회복합니다.",
+        "traits": "전술."
     },
     {
         "code": "60167",
-        "name": "Adapt and Overcome",
-        "text": "Commit only to a skill test during an attack or evasion.\nThe performing investigator ignores the alert and retaliate keywords during this test.",
-        "traits": "Practiced."
+        "name": "적응하고 극복하라",
+        "text": "공격 또는 회피 동안의 능력 테스트에만 소모할 수 있습니다.\n이번 테스트 동안, 능력 테스트를 수행하는 조사자는 ‘경계’와 ‘보복’ 키워드를 무시합니다.",
+        "traits": "숙련."
     },
     {
         "code": "60168",
-        "name": "Armed to the Teeth",
-        "text": "While it is committed to a skill test on an [[Item]] asset you control, Armed to the Teeth gains [wild] [wild].",
-        "traits": "Practiced."
+        "name": "빈틈없는 무장",
+        "text": "‘빈틈없는 무장’이 당신이 조종하는 [[물품]] 자산에 있는 능력 테스트에 소모된 동안, ‘빈틈없는 무장’은 [wild] [wild]을 획득합니다.",
+        "traits": "숙련."
+    },
+    {
+        "code": "60169",
+        "flavor": "우지끈하는 소리와 함께 머리가 지끈지끈하던 적도 한 방에.",
+        "name": "무자비한 일격",
+        "text": "이번 능력 테스트가 공격이었으며 성공했다면, 이번 공격은 +1 피해를 줍니다.",
+        "traits": "숙련."
     },
     {
         "code": "60170",
-        "flavor": "\"Good boy, Saxon.\"",
-        "name": "Police Dog",
-        "text": "[fast] During an attack or investigation at your location, exhaust Police Dog: The performing investigator gets +2 skill value for this test.",
-        "traits": "Ally. Creature. Police.",
-        "slot": "Ally"
+        "flavor": "“잘했어, 색슨.”",
+        "name": "경찰견",
+        "text": "[fast] 당신이 위치한 장소에서의 공격 또는 조사 동안, ‘경찰견’을 소진합니다: 능력 테스트를 수행하는 조사자는 이번 테스트에서 +2 능력값을 얻습니다.",
+        "traits": "조력자. 생물. 경찰.",
+        "slot": "조력자"
     },
     {
         "code": "60171",
         "name": "M1911",
-        "text": "Uses (4 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +2 [combat] and deal +1 damage for this attack. Ignore the retaliate keyword for this attack.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand"
+        "text": "사용(탄약 4발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +2 [combat]을 얻고 +1 피해를 줍니다. 이번 공격에서 ‘보복’ 키워드를 무시합니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손"
     },
     {
         "code": "60172",
-        "name": "Extended Barrel",
-        "text": "Fast. Play only during your turn.\nAttach to a [[Firearm]] asset you control.\nYou get +1 skill value while attacking with attached asset.",
-        "traits": "Item. Upgrade."
+        "name": "연장 총열",
+        "text": "신속. 당신의 차례 동안에만 플레이할 수 있습니다.\n당신이 조종하는 [[총]] 자산 하나에 부착합니다.\n부착된 자산으로 공격하는 동안, 당신은 +1 능력값을 얻습니다.",
+        "traits": "물품. 향상."
     },
     {
         "code": "60173",
-        "flavor": "\"Police work isn't about catching people. It's about protecting your community.\"",
-        "name": "On the Beat",
-        "text": "Fast. Play when your turn begins.\nUntil the end of your turn, you get +3 skill value while investigating or parleying.",
-        "traits": "Tactic. Police."
+        "flavor": "“경찰의 업무는 사람을 붙잡는 것만이 아닙니다. 우리 공동체를 보호하는 일도 하죠.”",
+        "name": "순찰",
+        "text": "신속. 당신의 차례를 시작할 때 플레이할 수 있습니다.\n당신의 차례가 끝날 때까지, 조사 또는 협상하는 동안 당신은 +3 능력값을 얻습니다.",
+        "traits": "전술. 경찰."
     },
     {
         "code": "60174",
-        "flavor": "At your peak.",
-        "name": "Physical Fitness",
-        "text": "<b>Move.</b> After this move, heal 3 damage.",
-        "traits": "Spirit."
+        "flavor": "그야말로 최상의 상태지.",
+        "name": "강인한 체력",
+        "text": "<b>이동</b>. 이번 이동이 끝난 후, 피해를 3 회복합니다.",
+        "traits": "영혼."
     },
     {
         "code": "60175",
-        "flavor": "More bullets than you know what to do with.",
-        "name": "Stock Ammo Reload",
-        "text": "Place 5 ammo, divided as you choose, among [[Firearm]] assets you control.",
-        "traits": "Supply."
+        "flavor": "다 처리하기에도 벅찰 만큼 많은 탄약이다.",
+        "name": "비축탄 재장전",
+        "text": "당신이 조종하는 [[총]] 자산들에, 당신의 선택에 따라 탄약을 도합 5발 나누어 놓습니다.",
+        "traits": "보급."
+    },
+    {
+        "code": "60176",
+        "flavor": "우지끈하는 소리와 함께 머리가 지끈지끈하던 적도 한 방에.",
+        "name": "무자비한 일격",
+        "text": "이번 능력 테스트가 공격이었으며 성공했다면, 이번 공격은 +1 피해를 줍니다(난이도를 넘어선 차이 2 이상으로 성공하면, 그 대신 +2 피해).",
+        "traits": "숙련. 전문화."
     },
     {
         "code": "60177",
-        "name": "Detective Sherman",
-        "subname": "Eagle Eye",
-        "text": "You get +1 [combat].\nDetective Sherman may be assigned damage and/or horror dealt to other investigators at your location.\n[reaction] After damage is placed on Detective Sherman, exhaust him: Discover 1 clue at your location.",
-        "traits": "Ally. Detective. Police.",
-        "slot": "Ally"
+        "name": "셔먼 형사",
+        "subname": "날카로운 눈썰미",
+        "text": "당신은 +1 [combat]을 얻습니다.\n당신이 위치한 장소에 있는 다른 조사자가 받는 피해 그리고/또는 공포를 ‘셔먼 형사’에 할당해도 됩니다.\n[reaction] ‘셔먼 형사’에 피해가 놓인 후, ‘셔먼 형사’를 소진합니다: 당신이 위치한 장소에서 단서를 1개 발견합니다.",
+        "traits": "조력자. 탐정. 경찰.",
+        "slot": "조력자"
     },
     {
         "code": "60178",
-        "name": "Endurance",
-        "text": "Starting. <i>(You may begin the game with 1 copy of a starting card in your opening hand.)</i>\n[fast] Spend 1 resource: You get +1 [combat] for this skill test (+2 [combat] instead if this is an attack or evasion).\n[fast] Spend 1 resource: You get +1 [agility] for this skill test (+2 [agility] instead if this is an attack or evasion).",
-        "traits": "Talent."
+        "name": "인내력",
+        "text": "시작물. <i>(당신은 자신의 시작 카드에, ‘시작물’ 카드 사본을 1장 갖고 게임을 시작해도 됩니다.)</i>\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [combat]을 얻습니다(이번 능력 테스트가 공격 또는 회피라면, 그 대신 +2 [combat]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [agility]을 얻습니다(이번 능력 테스트가 공격 또는 회피라면, 그 대신 +2 [agility]).",
+        "traits": "재능."
     },
     {
         "code": "60179",
-        "flavor": "\"Well, look at that. Who do we have here?\"",
-        "name": "Stakeout",
-        "text": "<b>Investigate</b> ([intellect]). You get +3 [intellect] for this investigation. If you succeed, discover 1 additional clue at your location and heal 2 horror.",
-        "traits": "Tactic."
+        "flavor": "“아니, 저것 좀 봐. 이게 누구실까?”",
+        "name": "잠복근무",
+        "text": "<b>조사</b>([intellect]). 당신은 이번 조사에서 +3 [intellect]을 얻습니다. 성공하면, 당신이 위치한 장소에서 추가로 단서를 1개 더 발견하고 공포를 2 회복합니다.",
+        "traits": "전술."
     },
     {
         "code": "60180",
-        "name": "Indomitable",
-        "text": "If an enemy has attacked an investigator at this location this round, Indomitable gains [wild] [wild] [wild].",
-        "traits": "Innate. Developed."
+        "name": "굴하지 않는 기세",
+        "text": "이번 라운드에 적 하나가 이 장소에 있는 조사자 한 명을 공격했다면, ‘굴하지 않는 기세’는 [wild] [wild] [wild]을 획득합니다.",
+        "traits": "본성. 단련된."
     },
     {
         "code": "60181",
-        "name": "Protective Vest",
-        "text": "You have 1 additional hand slot, which may only be used to hold a [[Firearm]] asset.\n[reaction] After you play Protective Vest: Search the top 9 cards of your deck for a [[Firearm]] or [[Upgrade]] card and add it to your hand. Shuffle your deck.",
-        "traits": "Item. Armor. Police.",
-        "slot": "Body"
+        "name": "방호 조끼",
+        "text": "당신에게 손 슬롯이 1칸 추가됩니다. 이 슬롯에는 [[총]] 자산만 놓을 수 있습니다.\n[reaction] 당신이 ‘방호 조끼’를 플레이한 후: 당신의 덱 맨 위 카드 9장 중에서 [[총]] 또는 [[향상]] 카드를 하나 찾아서 당신의 손으로 가져옵니다. 당신의 덱을 섞습니다.",
+        "traits": "물품. 방어구. 경찰.",
+        "slot": "신체"
     },
     {
         "code": "60182",
-        "name": "Thompson Submachine Gun",
-        "text": "Uses (6 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +3 [combat] and deal +1 damage for this attack.\n[reaction] After you resolve the above [action] ability, spend 1 ammo: <b>Fight</b> ([combat]). This attack deals +1 damage.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand x2"
+        "name": "톰슨 기관단총",
+        "text": "사용(탄약 6발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +3 [combat]을 얻고 +1 피해를 줍니다.\n[reaction] 당신이 위의 [action] 기능을 해결한 후, 탄약을 1발 소비합니다: <b>전투</b>([combat]). 이번 공격은 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손 x2"
     }
 ]

@@ -1,531 +1,741 @@
 [
     {
         "code": "12001",
-        "flavor": "\"Those creatures are <i>definitely</i> gonna know what hit 'em.\"",
-        "name": "Daniela Reyes",
-        "subname": "The Mechanic",
-        "text": "[reaction] After an enemy attacks an investigator at your location: Fight that enemy <i>(using either a basic fight action or a </i><b>Fight</b><i> ability on a card)</i>. (Limit once per round.)\n[elder_sign] effect: +1. Deal 1 damage to an enemy at your location.",
-        "traits": "Warden. Worker.",
-        "back_flavor": "Daniela worked hard to make a name for herself as a mechanic. She'd only just paid off her new garage when Arkham was devastated by a cataclysmic flood, sending her business quite literally underwater. Rather than mope, she rolled up her sleeves, like always, and got back to work. Now she works an extra shift tuning up engines at the new meat-packing factories. But she's started to hear talk about strange things going on in the waterfront district: locals gone missing; corpses drained of blood; and rumors of a shadowy figure that stalks the alleys at night. Daniela knows better than to dismiss these strange happenings as mere circumstance. Whatever it is, she intends to be ready.",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Guardian cards ([guardian]) level 0-5, Survivor cards ([survivor]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Daniela's Wrench, In Harm's Way, 1 random basic weakness."
+        "flavor": "“이 괴물 자식들. 정신이 번쩍 들 때까지 패버리겠어.”",
+        "name": "다니엘라 레예스",
+        "subname": "정비공",
+        "text": "[reaction] 적 하나가 당신이 위치한 장소에 있는 조사자 한 명을 공격한 후: 그 적과 전투합니다<i>(기본 전투 행동 또는 카드에 있는 [[전투]] 기능을 사용해서)</i>. (라운드당 1번 한정.)\n[elder_sign] 효과: +1. 당신이 위치한 장소에 있는 적 하나에게 피해를 1 줍니다.",
+        "traits": "파수꾼. 노동자.",
+        "back_flavor": "다니엘라는 정비공으로서 명성을 떨치기 위해 열심히 일했다. 그러나 정비소를 새로 개업하기 위한 대출금을 막 다 갚았을 무렵, 아컴은 대홍수로 초토화되었고 다니엘라의 사업도 말 그대로 물속에 처박히고 말았다. 하지만 다니엘라는 그대로 주저앉지 않았다. 언제나 그랬듯, 소매를 걷어붙이고 다시 열심히 일하기 시작했다. 이제 다니엘라는 새로 문을 연 육가공공장에서추가 근무까지 도맡아 가며 동력기를 손보기 시작했다. 그러던 중, 다니엘라는 강변 수몰지구에서 기이한 일이 벌어진다는 소문을 듣게 되었다. 주민이 사라지는가 하면, 피가 모조리 빨려 나간 시신이 발견되었고, 밤에 골목을 배회하는 정체불명의 그림자가 있다는 소문이었다. 다니엘라는 이런 기묘한 현상이 단순한 우연이 아님을 잘 알고 있다. 무슨 일이 벌어지든, 다니엘라는 만반의 대비를 할 것이다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0-5 수호자 카드([guardian]), 레벨 0-2 생존자 카드([survivor]), 레벨 0-5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): 다니엘라의 렌치, 자초한 위험, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "12002",
-        "name": "Daniela's Wrench",
-        "subname": "New and Improved",
-        "text": "Daniela Reyes deck only.\n[fast] Exhaust Daniela's Wrench: Choose an enemy at your location. That enemy engages you and makes an immediate attack.\n[action]: <b>Fight</b> ([combat]). You get +2 [combat] for this attack. If this enemy attacked you this round, this attack deals +1 damage.",
-        "traits": "Item. Tool. Weapon. Melee.",
-        "slot": "Hand"
+        "name": "다니엘라의 렌치",
+        "subname": "새롭게 개선한",
+        "text": "다니엘라 레예스 덱 전용.\n[fast] ‘다니엘라의 렌치’를 소진합니다: 당신이 위치한 장소에 있는 적을 하나 선택합니다. 그 적이 당신과 교전하고 즉시 한 번 공격합니다.\n[action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +2 [combat]을 얻습니다. 이번 라운드에 이 적이 당신을 공격했었다면, 이번 공격은 +1 피해를 줍니다.",
+        "traits": "물품. 도구. 무기. 근접.",
+        "slot": "손"
     },
     {
         "code": "12003",
-        "name": "In Harm's Way",
-        "text": "<b>Revelation</b> - Put In Harm's Way into play in your threat area.\n<b>Forced</b> - After you deal damage to an enemy: Take 1 damage and place 1 damage on In Harm's Way. If there is 3 or more damage on this card, discard it.\n<b>Forced</b> - When the game ends: Suffer 1 physical trauma.",
-        "traits": "Flaw."
+        "name": "자초한 위험",
+        "text": "<b>폭로</b> - ‘자초한 위험’을 플레이 영역 중 당신의 위협 영역에 둡니다.\n<b>강제</b> - 당신이 적 하나에게 피해를 준 후: 피해를 1 받고 ‘자초한 위험’에 피해를 1개 놓습니다. 이 카드에 놓인 피해가 3개 이상이면, 이 카드를 버립니다.\n<b>강제</b> - 게임이 끝날 때: 육체적 트라우마를 1 겪습니다.",
+        "traits": "결함."
     },
     {
         "code": "12004",
-        "flavor": "\"I can't stop now. Not when I'm so close to the truth.\"",
-        "name": "Joe Diamond",
-        "subname": "The Private Investigator",
-        "text": "[reaction] After you successfully investigate: Draw 1 card. (Limit once per round.)\n[elder_sign] effect: +1. If you succeed, draw 1 card and gain 1 resource.",
-        "traits": "Detective.",
-        "back_flavor": "Joe Diamond has more experience with supernatural nonsense than most. He has developed a keen intuition and a knack for getting to the bottom of even the most uncanny occurrences, helped in no small part by his willingness to get his hands dirty. But in recent weeks, even Joe has been hard-pressed to stay on top of his work. His desk is flooded with photos of grisly murders and reports of disappearances: people from all walks of life vanishing without a trace. Joe isn't sure how each of these events is connected, but he's not about to let the case go cold.",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Seeker cards ([seeker]) level 0-5, Guardian cards ([guardian]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Detective's Intuition, Dead Ends, 1 random basic weakness."
+        "flavor": "“진실에 이토록 가까이 왔는데, 이제 와서 멈출 수는 없습니다.”",
+        "name": "조 다이아몬드",
+        "subname": "사설탐정",
+        "text": "[reaction] 당신이 조사하는 데 성공한 후: 카드를 1장 뽑습니다. (라운드당 1번 한정.)\n[elder_sign] 효과: +1. 성공하면, 카드를 1장 뽑고 자원을 1개 획득합니다.",
+        "traits": "탐정.",
+        "back_flavor": "조 다이아몬드는 말도 안 되는 초자연적인 사건을 대다수의 일반인보다 숱하게 겪어 왔다. 조는 날카로운 직감을 갈고 닦는 일과 더불어, 손을 더럽히기도 마다하지 않는 근성 덕택에, 제아무리 기이한 사건이라 할지라도 진상을 파헤쳐낼 수 있었다. 하지만 최근 몇 주간 벌어진 사건은 이토록 노련한 조 다이아몬드마저도 제대로 따라잡기 버거울 지경이다. 조의 책상에는 끔찍한 살인 현장 사진뿐만 아니라 실종 사건 보고서까지 뒤덮여 있다. 신분과 계층을 가리지 않고 사람들이 흔적도 없이 사라지고 있다는 기록이었다. 조는 아직 이 사건들이 어떻게 연결되어 있는지 확신하지 못한다. 그러나, 이번 일도 미제 사건으로 남기지 않겠다는 의지만은 확고하다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0-5 탐구자 카드([seeker]), 레벨 0-2 수호자 카드([guardian]), 레벨 0-5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): 탐정의 직감, 난관에 봉착하다, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "12005",
-        "flavor": "\"I don't know how you do it, Mr. Diamond. Your insight never ceases to impress.\"",
-        "name": "Detective's Intuition",
-        "text": "Joe Diamond deck only.\nGain 2 resources and heal 1 damage or 1 horror.\n[reaction] After you draw Detective's Intuition during your turn: Reveal it and draw 2 additional cards.",
-        "traits": "Insight."
+        "flavor": "“다이아몬드 씨, 대체 어떻게 하신 거죠? 매번 대단한 통찰력에 감탄하게 되네요.”",
+        "name": "탐정의 직감",
+        "text": "조 다이아몬드 덱 전용.\n자원을 2개 획득하고, 피해를 1 또는 공포를 1 회복합니다.\n[reaction] 당신의 차례 동안, 당신이 ‘탐정의 직감’을 뽑은 후: 이 카드를 공개하고 카드를 추가로 2장 더 뽑습니다.",
+        "traits": "통찰."
     },
     {
         "code": "12006",
-        "name": "Dead Ends",
-        "text": "<b>Forced</b> - When you search your deck and Dead Ends is among the searched cards: Draw it, cancel the effects of the search, and shuffle your deck.\n<b>Forced</b> - When the game ends or you are eliminated, if this card is in your hand: You earn 2 fewer experience.",
-        "traits": "Blunder."
+        "name": "난관에 봉착하다",
+        "text": "<b>강제</b> - 당신의 덱을 찾아보다가, 이렇게 찾아본 카드 중에 ‘난관에 봉착하다’가 있을 때: 이 카드를 뽑고, 찾기 효과를 취소하고, 당신의 덱을 섞습니다.\n<b>강제</b> - 게임이 끝나거나 당신이 탈락할 때, 이 카드가 당신의 손에 있다면: 당신은 경험치를 2만큼 적게 얻습니다.",
+        "traits": "실수."
     },
     {
         "code": "12007",
-        "flavor": "\"You're quite good, but nobody can catch me.\"",
-        "name": "Trish Scarborough",
-        "subname": "The Former Spy",
-        "text": "You may take an additional action during your turn, which can only be used to evade.\n[elder_sign] effect: +0. After this test resolves, you may disengage from each enemy and move to a connecting location.",
-        "traits": "Agency. Criminal.",
-        "back_flavor": "Trish Scarborough enjoyed an exciting and dangerous career as a spy for the Black Chamber. She's no stranger to subterfuge, but never expected to be at the center of her own conspiracy when a new director arrived to run the organization. After a series of increasingly menial missions, she was strongly encouraged to \"take time for herself.\" Suspicious of her director's motives, she dug into the Chamber's records and discovered evidence of corruption going all the way to the top - rumors of an organization known as the Red Coterie working behind the scenes. Framed for leaking sensitive information, she's now on the run and driven to restore her good name.",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Rogue cards ([rogue]) level 0-5, Seeker cards ([seeker]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Covert Ops, Black Chamber Operative, 1 random basic weakness."
+        "flavor": "“실력은 인정하지. 하지만 날 붙잡지는 못해.”",
+        "name": "트리시 스카보로",
+        "subname": "전직 첩보원",
+        "text": "당신의 차례 동안, 당신은 추가로 행동을 1번 더 해도 됩니다. 단, 이 추가 행동은 회피에만 사용할 수 있습니다.\n[elder_sign] 효과: +0. 이번 테스트를 해결한 후, 당신은 “모든 적으로부터 교전을 풀고 이어진 장소 한 곳으로 이동”해도 됩니다.",
+        "traits": "요원. 범죄자.",
+        "back_flavor": "트리시 스카보로는 소위 블랙 체임버라는 조직에서 첩보원으로 몸담으며, 짜릿하면서도 위험한 임무를 맡아왔다. 위장과 기만에는 도가텄다고 생각했던 트리시지만, 정작 본인이 음모의 한복판에 휘말릴 거라고는 예상치 못했다. 모든 일은 새로운 국장이 부임하면서부터 시작되었다. 트리시는 점차 하찮은 임무에 배정되기 시작했으며, 급기야는 “자신을 돌아보는 시간을 가지라” 는 이야기까지 듣게 되었다. 국장에게서 미심쩍은 동기를 읽어낸 트리시는 블랙 체임버의 기록물을 파헤친 끝에, 상부까지 연쇄적으로 이어지는 부패의 증거를 발견했다. 나아가 이 모든 기만의 배후에 붉은 동지회라는 비밀 결사가 연관되어 있다는 정황을 포착했다. 이제 기밀 유출 혐의까지 뒤집어쓴 트리시는 도망자 신세가 되었고, 오명을 지우기 위해 나섰다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0-5 무법자 카드([rogue]), 레벨 0-2 탐구자 카드([seeker]), 레벨 0-5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): 비밀 작전, 블랙 체임버 정보원, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "12008",
-        "flavor": "There are alley cats more conspicuous than you.",
-        "name": "Covert Ops",
-        "subname": "In the Shadows",
-        "text": "Trish Scarborough deck only.\n[reaction] After you evade an enemy, exhaust Covert Ops: Either draw 1 card, or move to a connecting location.",
-        "traits": "Talent. Illicit."
+        "flavor": "뒷골목의 길고양이보다도 은밀하고 조용하게.",
+        "name": "비밀 작전",
+        "subname": "그림자 속으로",
+        "text": "트리시 스카보로 덱 전용.\n[reaction] 당신이 적 하나를 회피한 후, ‘비밀 작전’을 소진합니다: 카드를 1장 뽑거나 이어진 장소 한 곳으로 이동합니다.",
+        "traits": "재능. 불법."
     },
     {
         "code": "12009",
-        "flavor": "\"There is nowhere to run, Ms. Scarborough.\"",
-        "name": "Black Chamber Operative",
-        "text": "Hunter. Prey (Trish Scarborough only).\n<b>Forced</b> - After you evade Black Chamber Operative: Place 1 of your clues on your location. If you cannot, this enemy readies, engages you, and makes an immediate attack.",
-        "traits": "Humanoid. Coterie."
+        "flavor": "“스카보로 양, 더는 달아날 곳도 없잖습니까.”",
+        "name": "블랙 체임버 정보원",
+        "text": "사냥꾼. 먹잇감(오직 ‘트리시 스카보로’만 쫓습니다).\n<b>강제</b> - 당신이 ‘블랙 체임버 정보원’을 회피한 후: 당신이 가진 단서 1개를 당신이 위치한 장소에 놓습니다. 그렇게 할 수 없다면, 이 적이 준비 상태가 되고, 당신과 교전하고, 즉시 한 번 공격합니다.",
+        "traits": "인간형. 동지회."
     },
     {
         "code": "12010",
-        "flavor": "\"I'll show you <i>real</i> magic.\"",
-        "name": "Dexter Drake",
-        "subname": "The Magician",
-        "text": "[reaction] After you play an asset: Either return another non-story asset you control to your hand, or play a different asset from your hand <i>(paying its cost)</i>. (Limit once per round.)\n[elder_sign] effect: +1. You may return a non-story asset at your location to its owner's hand.",
-        "traits": "Performer. Sorcerer.",
-        "back_flavor": "After finding scraps of the dangerous and mysterious Necronomicon while fighting in the Great War, Dexter Drake wasted no small effort in hunting down and translating more pages. At first, his goal was to keep its evil contained. However, Dexter's curiosity drove him to delve deeper into the profane text, tempted by the promise of \"true\" magic. Dexter is sure he has what it takes to decode the text: he proved his courage in the war and his resourcefulness on stage. But true magic comes at a cost. Will Dexter prove his mastery over the arcane, or will the arcane overpower him?",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Mystic cards ([mystic]) level 0-5, Rogue cards ([rogue]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): \"For my next trick...\", The Necronomicon <i>(Drake Translation)</i>, 1 random basic weakness."
+        "flavor": "“진정한 마법을 보여주지.”",
+        "name": "덱스터 드레이크",
+        "subname": "마술사",
+        "text": "[reaction] 당신이 자산 하나를 플레이한 후: 당신이 조종하는 다른 자산 중에서, 이야기 자산이 아닌 것 하나를 당신의 손으로 되돌리거나 (또는) 당신의 손에서 그와 명칭이 다른 자산을 하나 플레이합니다<i>(비용은 지불해야 합니다)</i>. (라운드당 1번 한정.)\n[elder_sign] 효과: +1. 당신은 자신이 위치한 장소에 있는 자산 중에서, 이야기 자산이 아닌 것 하나를 소유자의 손으로 되돌려도 됩니다.",
+        "traits": "공연자. 주술사.",
+        "back_flavor": "덱스터 드레이크는 세계대전 전장에서 위험하고도 불가사의한 네크로노미콘에서 떨어져 나온 낱장 일부를 우연히 손에 넣었다. 그리고 더많은 낱장을 확보하고 번역하기 위해 적지 않은 시간과 노력을 쏟아부었다. 처음에는 이 사악한 마도서가 세상에 풀려나지 않도록 막기 위한 목적이었다. 그러나, \"진정한\" 마법에 대한 약조에 홀려 호기심이 타오른 덱스터는 결국 이 금단의 서책에 더욱 깊이 빠져들고 말았다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0-5 신비주의자 카드([mystic]), 레벨 0-2 무법자 카드([rogue]), 레벨 0-5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): “다음으로 선보일 묘기는…”, 네크로노미콘<i>(드레이크 번역본)</i>, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "12011",
-        "name": "\"For my next trick...\"",
-        "text": "Dexter Drake deck only.\nSearch your deck for a [[Spell]] or [[Item]] asset and play it, reducing its cost by 2 <i>(shuffle your deck)</i>. This action does not provoke attacks of opportunity.",
-        "traits": "Spell. Trick."
+        "name": "“다음으로 선보일 묘기는…”",
+        "text": "덱스터 드레이크 덱 전용.\n당신의 덱에서 [[마법]] 또는 [[물품]] 자산을 하나 찾아서, 비용을 2 낮춰 플레이합니다<i>(당신의 덱을 섞습니다)</i>. 이 행동은 틈새 공격을 유발하지 않습니다.",
+        "traits": "마법. 속임수."
     },
     {
         "code": "12012",
-        "name": "The Necronomicon",
-        "subname": "Drake Translation",
-        "text": "<b>Revelation</b> - Put The Necronomicon into play in your threat area. It cannot leave play except by the [action] ability below.\nYou cannot play assets or trigger abilities on other assets you control.\n[action]: Test [willpower] (5). If you succeed, discard The Necronomicon. If you fail, shuffle it into your deck and take 1 horror.",
-        "traits": "Item. Tome. Cursed.",
-        "slot": "Arcane"
+        "name": "네크로노미콘",
+        "subname": "드레이크 번역본",
+        "text": "<b>폭로</b> - ‘네크로노미콘’을 플레이 영역 중 당신의 위협 영역에 둡니다. 이 카드는 아래의 [action] 기능 외의 방법으로는 플레이 영역에서 나갈 수 없습니다.\n당신은 자산을 플레이할 수도, 당신이 조종하는 다른 자산에 있는 기능을 격발할 수도 없습니다.\n[action]: [willpower] (5)를 테스트합니다. 성공하면, ‘네크로노미콘’을 버립니다. 실패하면, 이 카드를 당신의 덱에 섞어넣고 공포를 1 받습니다.",
+        "traits": "물품. 서적. 저주받은.",
+        "slot": "마법"
     },
     {
         "code": "12013",
-        "flavor": "\"My sister's sacrifice won't be in vain.\"",
-        "name": "Isabelle Barnes",
-        "subname": "The Returned",
-        "text": "[fast] During a skill test you are performing, take 1 direct horror: Commit an eligible skill from your discard pile to this test. After this test resolves, shuffle that card into your deck. (Limit once per round.)\n[elder_sign] effect: +1. If you succeed, heal 1 horror.",
-        "traits": "Chosen. Hunter.",
-        "back_flavor": "Isabelle Barnes has been on the run for as long as she can remember. She finally escaped from the Olmsteads, a family cult who thought of her as the \"final piece\" for some dark and twisted ritual. She doesn't know what made her so special to the cult. But now, thanks to her sister Jenny, Isabelle is finally free. But freedom comes at a cost. Her sister gave everything to get Isabelle back, and for that, Isabelle intends to make the Olmsteads - and all those who prey on the weak and innocent - pay in blood. Armed with her lost sister's twin .45s, Isabelle can finally turn to face her pursuers head on.",
-        "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) level 0-5, Mystic cards ([mystic]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Isabelle's Twin .45s, Breaking Point, 1 random basic weakness."
+        "flavor": "“언니의 희생을 결코 헛되게 하지 않겠어.”",
+        "name": "이자벨 반즈",
+        "subname": "되돌아온 자",
+        "text": "[fast] 당신이 수행하는 능력 테스트 동안, 직접적인 공포를 1 받습니다: 당신의 버린 카드 더미에서 적합한 능력 카드 1장을 이번 테스트에 소모합니다. 이번 테스트를 해결한 후, 그 카드를 당신의 덱에 섞어넣습니다. (라운드당 1번 한정.)\n[elder_sign] 효과: +1. 성공하면, 공포를 1 회복합니다.",
+        "traits": "선택받은 자. 사냥꾼.",
+        "back_flavor": "이자벨 반즈는 기억이 닿는 한, 언제나 도망자 신세였다. 이자벨은자신을 사악하고 뒤틀린 의식의 “마지막 조각”이라 칭했던 올름스테드 가문으로부터 마침내 달아날 수 있었지만, 이 사교도 가문이 왜 자신을 제물로 낙점했는지는 끝내 알지 못했다. 언니인 제니 덕분에 이자벨은 마침내 자유의 몸이 되었지만, 자유에는 너무도 큰 대가가 따랐다. 제니는 이자벨을 되찾아오기 위해 자신의 모든 것을 걸었던 것이다. 이제 이자벨은 올름스테드 가문뿐만 아니라 약하고 무고한 이들을 희생양으로 삼는 모든 이들에게 피로써 값을 치르게 하겠노라고 결심했다. 다시는 만날 수없을지도 모를 언니가 남긴 한 쌍의 45구경 권총을 쥔 채, 이자벨은 마침내 자신을 사냥하던 자들과 정면으로 맞설 수 있게 되었다.",
+        "back_text": "<b>덱 크기</b>: 30장.\n<b>덱 구성 선택지</b>: 레벨 0-5 생존자 카드([survivor]), 레벨 0-2 신비주의자 카드([mystic]), 레벨 0-5 중립 카드.\n<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): 이자벨의 45구경 쌍권총, 한계점, 무작위 기본 약점 카드 1장."
     },
     {
         "code": "12014",
-        "name": "Isabelle's Twin .45s",
-        "subname": "Loaded with Vengeance",
-        "text": "Isabelle Barnes deck only. Uses (6 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +1 [combat] and deal +1 damage for this attack.\n[reaction] After you resolve the above ability, spend 1 ammo and exhaust Isabelle's Twin .45s: <b>Fight</b> ([agility]). You get +1 [agility] and deal +1 damage for this attack.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand x2"
+        "name": "이자벨의 45구경 쌍권총",
+        "subname": "복수로 장전되다",
+        "text": "이자벨 반즈 덱 전용. 사용(탄약 6발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻고 +1 피해를 줍니다.\n[reaction] 당신이 위의 기능을 해결한 후, 탄약을 1발 소비하고 ‘이자벨의 45구경 쌍권총’을 소진합니다: <b>전투</b>([agility]). 당신은 이번 공격에서 +1 [agility]을 얻고 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손 x2"
     },
     {
         "code": "12015",
-        "name": "Breaking Point",
-        "text": "<b>Revelation</b> - Take 1 direct damage. Then, if you have 6 or fewer remaining sanity, take 1 direct damage. Then, if you have 3 or fewer remaining sanity, take 1 direct damage.",
-        "traits": "Hardship."
+        "name": "한계점",
+        "text": "<b>폭로</b> - 직접적인 피해를 1 받습니다. 그런 다음, 당신의 남은 정신력이 6 이하라면, 직접적인 피해를 1 받습니다. 그런 다음, 당신의 남은 정신력이 3 이하라면, 직접적인 피해를 1 받습니다.",
+        "traits": "곤경."
     },
     {
         "code": "12016",
-        "flavor": "\"I'm not here to help you shop; I'm here to keep you alive.\"",
-        "name": "Bodyguard",
-        "text": "Bodyguard may be assigned damage dealt to other investigators at your location.\n[reaction] When Bodyguard is defeated: Deal 1 damage to an enemy at your location.",
-        "traits": "Ally.",
-        "slot": "Ally"
+        "flavor": "“당신 쇼핑이나 돕자고 따라다니는 줄 아십니까? 당신 목숨을 지키겠다고 온 겁니다.”",
+        "name": "경호원",
+        "text": "당신이 위치한 장소에 있는 다른 조사자가 받는 피해를 ‘경호원’에 할당해도 됩니다.\n[reaction] ‘경호원’이 쓰러질 때: 당신이 위치한 장소에 있는 적 하나에게 피해를 1 줍니다.",
+        "traits": "조력자.",
+        "slot": "조력자"
     },
     {
         "code": "12017",
-        "name": "Endurance",
-        "text": "[fast] Spend 1 resource: You get +1 [combat] for this skill test (+2 [combat] instead if this is an attack or evasion).\n[fast] Spend 1 resource: You get +1 [agility] for this skill test (+2 [agility] instead if this is an attack or evasion).",
-        "traits": "Talent."
+        "name": "인내력",
+        "text": "[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [combat]을 얻습니다(이번 능력 테스트가 공격 또는 회피라면, 그 대신 +2 [combat]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [agility]을 얻습니다(이번 능력 테스트가 공격 또는 회피라면, 그 대신 +2 [agility]).",
+        "traits": "재능."
     },
     {
         "code": "12018",
-        "flavor": "\"Preparing for Armageddon seems insane until it's the end of the world!\"",
-        "name": "Logan Hastings",
-        "subname": "Bounty Hunter",
-        "text": "You get +1 [combat].\n[reaction] After you defeat an enemy, exhaust Logan Hastings: Gain 1 resource.",
-        "traits": "Ally. Hunter.",
-        "slot": "Ally"
+        "flavor": "“세상이 결딴나기 전까지는 종말을 대비하는 사람이 미치광이로 보이겠지!”",
+        "name": "로건 헤이스팅스",
+        "subname": "현상금 사냥꾼",
+        "text": "당신은 +1 [combat]을 얻습니다.\n[reaction] 당신이 적 하나를 쓰러뜨린 후, ‘로건 헤이스팅스’를 소진합니다: 자원을 1개 획득합니다.",
+        "traits": "조력자. 사냥꾼.",
+        "slot": "조력자"
     },
     {
         "code": "12019",
         "name": "M1911",
-        "text": "Uses (4 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +1 [combat] and deal +1 damage for this attack.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand"
+        "text": "사용(탄약 4발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻고 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손"
+    },
+    {
+        "code": "12020",
+        "flavor": "덩굴이나 수풀을 헤쳐나가기 위한 칼이지만, 촉수를 베어 낼 때도 제격이다.",
+        "name": "마체테",
+        "text": "[action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻습니다. 공격받은 적이 당신과 교전 중인 유일한 적이고 성공했다면, 당신은 이번 공격에서 +1 피해를 주기 위해 ‘마체테’를 소진해도 됩니다.",
+        "traits": "물품. 무기. 근접.",
+        "slot": "손"
     },
     {
         "code": "12021",
-        "flavor": "Nothing's gonna keep you down.",
-        "name": "Resilience",
-        "traits": "Talent."
+        "flavor": "어떤 시련도 당신을 무너뜨릴 수 없으리.",
+        "name": "강인한 회복력",
+        "traits": "재능."
     },
     {
         "code": "12022",
-        "name": "Lesson Learned",
-        "text": "Fast. Play after an enemy attacks you.\nDiscover 1 clue at your location.",
-        "traits": "Insight. Spirit."
+        "name": "뼈아픈 교훈",
+        "text": "신속. 적 하나가 당신을 공격한 후 플레이할 수 있습니다.\n당신이 위치한 장소에서 단서를 1개 발견합니다.",
+        "traits": "통찰. 영혼."
     },
     {
         "code": "12023",
-        "flavor": "\"Keep digging. You'll find something you need in there.\"",
-        "name": "Right Tool for the Job",
-        "text": "Search the top 9 cards of your deck for a [[Tool]] or [[Weapon]] asset and add it to your hand. Shuffle your deck.",
-        "traits": "Insight."
+        "flavor": "“계속 뒤져 봐. 필요한 게 들어 있긴 할 테니까.”",
+        "name": "딱 알맞은 도구",
+        "text": "당신의 덱 맨 위 카드 9장 중에서 [[도구]] 또는 [[무기]] 자산을 하나 찾아서 당신의 손으로 가져옵니다. 당신의 덱을 섞습니다.",
+        "traits": "통찰."
+    },
+    {
+        "code": "12024",
+        "name": "범죄 현장",
+        "text": "당신의 첫 번째 행동으로만 플레이할 수 있습니다.\n당신이 위치한 장소에서 단서를 1개 발견합니다(당신이 위치한 장소에 적이 있다면, 그 대신 단서 2개). 이 행동은 틈새 공격을 유발하지 않습니다.",
+        "traits": "통찰. 대담한."
+    },
+    {
+        "code": "12025",
+        "flavor": "우지끈하는 소리와 함께 머리가 지끈지끈하던 적도 한 방에.",
+        "name": "무자비한 일격",
+        "text": "이번 능력 테스트가 공격이었으며 성공했다면, 이번 공격은 +1 피해를 줍니다.",
+        "traits": "숙련."
     },
     {
         "code": "12026",
-        "name": "Counterattack",
-        "text": "Fast. Play when an enemy attacks an investigator at your location <i>(before resolving that attack)</i>.\nCancel that attack. Deal 1 damage to that enemy.",
-        "traits": "Spirit. Tactic."
+        "name": "반격",
+        "text": "신속. 적 하나가 당신이 위치한 장소에 있는 조사자 한 명을 공격할 때 플레이할 수 있습니다<i>(해당 공격을 해결하기 전에)</i>.\n그 공격을 취소합니다. 그 적에게 피해를 1 줍니다.",
+        "traits": "영혼. 전술."
     },
     {
         "code": "12027",
-        "flavor": "\"I'm not here to help you shop; I'm here to keep you alive.\"",
-        "name": "Bodyguard",
-        "text": "Bodyguard may be assigned damage dealt to other investigators at your location.\n[reaction] When Bodyguard is defeated: Deal 2 damage to an enemy at your location.",
-        "traits": "Ally.",
-        "slot": "Ally"
+        "flavor": "“당신 쇼핑이나 돕자고 따라다니는 줄 아십니까? 당신 목숨을 지키겠다고 온 겁니다.”",
+        "name": "경호원",
+        "text": "당신이 위치한 장소에 있는 다른 조사자가 받는 피해를 ‘경호원’에 할당해도 됩니다.\n[reaction] ‘경호원’이 쓰러질 때: 당신이 위치한 장소에 있는 적 하나에게 피해를 2 줍니다.",
+        "traits": "조력자.",
+        "slot": "조력자"
     },
     {
         "code": "12028",
-        "flavor": "Twenty-two and a half pounds of steel vengeance.",
-        "name": "Sledgehammer",
-        "text": "[action]: <b>Fight</b> ([combat]). This attack deals + 1 damage.\n[action][action]: <b>Fight</b> ([combat]). You get +3 [combat] for this attack. If you succeed, you may exhaust Sledgehammer for this attack to deal +2 damage.",
-        "traits": "Item. Tool. Weapon. Melee.",
-        "slot": "Hand x2"
+        "flavor": "22.5파운드짜리 강철 복수.",
+        "name": "대형 망치",
+        "text": "[action]: <b>전투</b>([combat]). 이번 공격은 +1 피해를 줍니다.\n[action][action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +3 [combat]을 얻습니다. 성공하면, 당신은 이번 공격에서 +2 피해를 주기 위해 ‘대형 망치’를 소진해도 됩니다.",
+        "traits": "물품. 도구. 무기. 근접.",
+        "slot": "손 x2"
     },
     {
         "code": "12029",
-        "name": "Winchester Model 12",
-        "text": "Uses (3 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([combat]). You get +3 [combat] for this attack. If you succeed, this attack deals +1 damage for each point you succeed by (to a maximum of +4). If you fail and would deal damage to another investigator, this attack deals 1 damage for each point you fail by (to a maximum of 5 damage).",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand x2"
+        "name": "윈체스터 모델 12",
+        "text": "사용(탄약 3발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([combat]). 당신은 이번 공격에서 +3 [combat]을 얻습니다. 성공하면, 난이도를 넘어선 차이마다, 이번 공격은 +1 피해를 줍니다(최대 +4 피해). 실패하여 다른 조사자에게 피해를 주려 하면, 난이도에 모자란 차이마다, 이번 공격은 피해를 1 줍니다(최대 피해 5).",
+        "traits": "물품. 무기. 총.",
+        "slot": "손 x2"
     },
     {
         "code": "12030",
-        "flavor": "\"I've taken every class that Dr. Christopher offers!\"",
-        "name": "Dorothy Simmons",
-        "subname": "Straight-A Student",
-        "text": "You get +1 [intellect].\n[reaction] After you successfully investigate by exactly 1 or 3, exhaust Dorothy Simmons: Gain 1 resource.",
-        "traits": "Ally. Miskatonic.",
-        "slot": "Ally"
+        "flavor": "“크리스토퍼 박사님께서 개설하신 강의는 하나도 안 빼고 다 들었답니다!”",
+        "name": "도로시 시먼스",
+        "subname": "전과목 우등생",
+        "text": "당신은 +1 [intellect]을 얻습니다.\n[reaction] 당신이 정확히 난이도를 넘어선 차이 1 또는 3으로 조사하는 데 성공한 후, ‘도로시 시먼스’를 소진합니다: 자원을 1개 획득합니다.",
+        "traits": "조력자. 미스캐토닉.",
+        "slot": "조력자"
+    },
+    {
+        "code": "12031",
+        "name": "지문 감식 도구",
+        "text": "사용(소모품 3개).\n[action] ‘지문 감식 도구’를 소진하고 소모품을 1개 소비합니다: <b>조사</b>([intellect]). 당신은 이번 조사에서 +1 [intellect]을 얻습니다. 성공하면, 당신이 위치한 장소에서 추가로 단서를 1개 더 발견합니다.",
+        "traits": "물품. 도구.",
+        "slot": "손"
+    },
+    {
+        "code": "12032",
+        "flavor": "추가 학점을 따기 위해 일할 뿐.",
+        "name": "실험실 조교",
+        "text": "당신이 손에 들 수 있는 카드 장수 제한이 2만큼 늘어납니다.\n[reaction] 당신이 ‘실험실 조교’를 플레이한 후: 카드를 2장 뽑습니다.",
+        "traits": "조력자. 미스캐토닉. 과학.",
+        "slot": "조력자"
     },
     {
         "code": "12033",
-        "flavor": "\"I could swear we've been here before...\"",
-        "name": "Local Map",
-        "text": "Uses (4 secrets).\n[action] Spend 1 secret: <b>Investigate</b> ([intellect]). Investigate a revealed connecting location. You get +1 [intellect] for this investigation. If you succeed, you may exhaust Local Map to move to that location.",
-        "traits": "Item.",
-        "slot": "Hand"
+        "flavor": "“분명 여기에 와본 적이 있는 것 같은데…”",
+        "name": "현지 지도",
+        "text": "사용(비밀 4개).\n[action] 비밀을 1개 소비합니다: <b>조사</b>([intellect]). 공개된 이어진 장소 한 곳을 조사합니다. 당신은 이번 조사에서 +1 [intellect]을 얻습니다. 성공하면, 당신은 해당 장소로 이동하기 위해 ‘현지 지도’를 소진해도 됩니다.",
+        "traits": "물품.",
+        "slot": "손"
+    },
+    {
+        "code": "12034",
+        "flavor": "보이지 않는 세계를 투과하는 렌즈. 때로는 당신이 보길 원치 않던 존재를 보여주기도 한다.",
+        "name": "돋보기",
+        "text": "신속.\n조사하는 동안, 당신은 +1 [intellect]을 얻습니다.",
+        "traits": "물품. 도구.",
+        "slot": "손"
     },
     {
         "code": "12035",
-        "name": "Sharp Rhetoric",
-        "text": "[fast] Spend 1 resource: You get +1 [intellect] for this skill test (+2 [intellect] instead if this is an investigation or parley).\n[fast] Spend 1 resource: You get +1 [willpower] for this skill test (+2 [willpower] instead if this is an investigation or parley).",
-        "traits": "Talent."
+        "name": "빈틈없는 논법",
+        "text": "[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [intellect]을 얻습니다(이번 능력 테스트가 조사 또는 협상이라면, 그 대신 +2 [intellect]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [willpower]를 얻습니다(이번 능력 테스트가 조사 또는 협상이라면, 그 대신 +2 [willpower]).",
+        "traits": "재능."
     },
     {
         "code": "12036",
-        "flavor": "You learn so much more by getting up-close and personal.",
-        "name": "Gather Intel",
-        "text": "Fast. Play when an enemy enters your location.\nDraw 2 cards.",
-        "traits": "Insight."
+        "flavor": "바로 코앞까지 다가가면 더 많은 것을 알아낼 수 있다.",
+        "name": "첩보 활동",
+        "text": "신속. 당신이 위치한 장소에 적 하나가 들어올 때 플레이할 수 있습니다.\n카드를 2장 뽑습니다.",
+        "traits": "통찰."
     },
     {
         "code": "12037",
-        "name": "Through the Cracks",
-        "text": "<b>Evade</b> ([agility]). You get +1 [agility] for this evasion for each clue you control (to a maximum of +3). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location.",
-        "traits": "Insight. Trick."
+        "name": "허술한 감시를 틈타서",
+        "text": "<b>회피</b>([agility]). 당신이 조종하는 단서마다, 당신은 이번 회피에서 +1 [agility]을 얻습니다(최대 +3). 성공하면, 당신은 “자신과 교전 중인 모든 적으로부터 교전을 풀고, 공개된 이어진 장소 한 곳으로 이동”해도 됩니다.",
+        "traits": "통찰. 속임수."
+    },
+    {
+        "code": "12038",
+        "name": "직감에 따라 움직이다",
+        "text": "신속. 당신의 차례 동안에만 플레이할 수 있습니다.\n당신이 위치한 장소에서 단서를 1개 발견합니다.",
+        "traits": "통찰."
+    },
+    {
+        "code": "12039",
+        "flavor": "거대한 불가사의를 밝혀내기 위한 작은 조각 하나.",
+        "name": "추론",
+        "text": "이번 능력 테스트가 장소 조사였으며 성공했다면, 그 장소에서 추가로 단서를 1개 더 발견합니다.",
+        "traits": "숙련."
     },
     {
         "code": "12040",
-        "name": "Mysterious Grimoire",
-        "text": "Uses (4 secrets).\n[fast] During your turn, spend 1 or 2 secrets and exhaust Mysterious Grimoire: Search the top 3 cards (or 6 cards instead if you spent 2 secrets) of your deck for a card and draw it. If 1 or more weaknesses are among the searched cards, draw them as well. Shuffle your deck.",
-        "traits": "Item. Tome.",
-        "slot": "Hand"
+        "name": "기이한 마도서",
+        "text": "사용(비밀 4개).\n[fast] 당신의 차례 동안, 비밀을 1개 또는 2개 소비하고, ‘기이한 마도서’를 소진합니다: 당신의 덱 맨 위 카드 3장(당신이 비밀을 2개 소비했다면, 그 대신 6장) 중에서 카드를 1장 찾아서 뽑습니다. 찾아본 카드 중에 약점이 1장 이상 있다면, 해당 약점도 모두 뽑습니다. 당신의 덱을 섞습니다.",
+        "traits": "물품. 서적.",
+        "slot": "손"
     },
     {
         "code": "12041",
-        "name": "Through the Cracks",
-        "text": "<b>Evade</b> ([agility]). You get +2 [agility] for this evasion for each clue you control (to a maximum of +6). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location.",
-        "traits": "Insight. Trick."
+        "name": "허술한 감시를 틈타서",
+        "text": "<b>회피</b>([agility]). 당신이 조종하는 단서마다, 당신은 이번 회피에서 +2 [agility]을 얻습니다(최대 +6). 성공하면, 당신은 “자신과 교전 중인 모든 적으로부터 교전을 풀고, 공개된 이어진 장소 한 곳으로 이동”해도 됩니다.",
+        "traits": "통찰. 속임수."
+    },
+    {
+        "code": "12042",
+        "flavor": "“우리는 환히 불을 밝힌 서재에서 밤을 지새우며, 훗날 계획에 대해서 초조하게 논의했다.” —H.P. 러브크래프트, “벽 속의 쥐”",
+        "name": "학구열",
+        "text": "영속.\n당신은 모든 게임에서 추가로 시작 카드를 1장 더 가지고 시작합니다.",
+        "traits": "재능."
     },
     {
         "code": "12043",
-        "name": "Unbridled Knowledge",
-        "text": "Reveal the top 5 cards of your deck (8 cards instead if you control 2 or more clues). Draw 3 of them and place the rest of those cards on the top and/or bottom of your deck in any order.",
-        "traits": "Insight."
+        "name": "고삐 풀린 지식",
+        "text": "당신의 덱 맨 위 카드를 5장(당신이 조종하는 단서가 2개 이상이라면, 그 대신 8장) 공개합니다. 그중 3장을 뽑고, 나머지 카드는 당신의 덱 맨 위 그리고/또는 맨 밑에 원하는 순서대로 놓습니다.",
+        "traits": "통찰."
+    },
+    {
+        "code": "12044",
+        "flavor": "“이게 뭔 대단한 행운의 물건이라고. 그냥 담배가 눅눅해지는 것만 막아줄 뿐이야.”",
+        "name": "행운의 담뱃갑",
+        "text": "[reaction] 당신이 난이도를 넘어선 차이 2 이상으로 능력 테스트에 성공한 후, ‘행운의 담뱃갑’을 소진합니다: 카드를 1장 뽑습니다.",
+        "traits": "물품. 부적.",
+        "slot": "액세서리"
     },
     {
         "code": "12045",
-        "name": "M1903 Hammerless",
-        "text": "Uses (4 ammo).\n[action] Spend 1 ammo: <b>Fight</b> ([agility]). If the targeted enemy is exhausted, this attack deals +1 damage.",
-        "traits": "Item. Weapon. Firearm.",
-        "slot": "Hand"
+        "name": "M1903 해머리스",
+        "text": "사용(탄약 4발).\n[action] 탄약을 1발 소비합니다: <b>전투</b>([agility]). 대상이 된 적이 소진 상태라면, 이번 공격은 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 총.",
+        "slot": "손"
     },
     {
         "code": "12046",
-        "flavor": "\"I suppose I'll help you... for now.\"",
-        "name": "Olivier Bishop",
-        "subname": "Haughty Art \"Collector\"",
-        "text": "You get +1 [agility].\n[fast] During your turn, exhaust Olivier Bishop: Move to a connecting location.",
-        "traits": "Ally. Criminal. Socialite.",
-        "slot": "Ally"
+        "flavor": "“일단은 돕겠습니다만…”",
+        "name": "올리비에 비숍",
+        "subname": "거만한 미술품 “수집가”",
+        "text": "당신은 +1 [agility]을 얻습니다.\n[fast] 당신의 차례 동안, ‘올리비에 비숍’을 소진합니다: 이어진 장소 한 곳으로 이동합니다.",
+        "traits": "조력자. 범죄자. 유명 인사.",
+        "slot": "조력자"
     },
     {
         "code": "12047",
-        "name": "Silver Tongue",
-        "text": "[fast] Spend 1 resource: You get +1 [intellect] for this skill test (+2 [intellect] instead if this is an evasion or parley).\n[fast] Spend 1 resource: You get +1 [agility] for this skill test (+2 [agility] instead if this is an evasion or parley).",
-        "traits": "Talent."
+        "name": "화려한 언변",
+        "text": "[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [intellect]을 얻습니다(이번 능력 테스트가 회피 또는 협상이라면, 그 대신 +2 [intellect]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [agility]을 얻습니다(이번 능력 테스트가 회피 또는 협상이라면, 그 대신 +2 [agility]).",
+        "traits": "재능."
     },
     {
         "code": "12048",
-        "flavor": "Worse than a kid in a candy shop.",
-        "name": "Sticky Fingers",
-        "text": "Limit 1 per investigator.\n[reaction] After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource.",
-        "traits": "Talent."
+        "flavor": "사탕 가게에서 눈 돌아간 꼬마보다도 손버릇을 참기 힘들다.",
+        "name": "나쁜 손버릇",
+        "text": "조사자당 1장 한정.\n[reaction] 당신이 적 하나를 회피하는 데 성공한 후, ‘나쁜 손버릇’을 소진합니다: 자원을 1개 획득합니다.",
+        "traits": "재능."
+    },
+    {
+        "code": "12049",
+        "flavor": "“왜 갖고 다니냐고? 왜 그러면 안 되는데?”",
+        "name": "도둑질 도구",
+        "text": "사용(소모품 6개).\n[action] 소모품을 1개 소비합니다: <b>조사</b> ([intellect] 또는 [agility]). 성공하면, 자원을 1개 획득합니다.",
+        "traits": "물품. 도구. 불법.",
+        "slot": "손"
+    },
+    {
+        "code": "12050",
+        "flavor": "깽판보다는 조금 더 고상한 표현이다.",
+        "name": "무단 침입",
+        "text": "<b>조사</b>([intellect]). 이번 조사에서 당신의 [intellect]에 당신의 [agility]을 추가합니다. 난이도를 넘어선 차이 2 이상으로 성공하면, 당신은 이 장소에 있는 적 하나를 자동 회피해도 됩니다. 이 행동은 틈새 공격을 유발하지 않습니다.",
+        "traits": "속임수."
     },
     {
         "code": "12051",
-        "flavor": "You can't put a price on fame.\nOr can you?",
-        "name": "Paint the Town Red",
-        "text": "<b>Parley.</b> Search the top 9 cards of the encounter deck for a non-[[Elite]] enemy, draw it, and gain resources equal to that enemy's printed health. Shuffle the encounter deck.",
-        "traits": "Fortune. Gambit."
+        "flavor": "명성은 돈으로 살 수 없다고들 한다. 과연 그럴까?",
+        "name": "야단법석",
+        "text": "<b>협상</b>. 조우 덱 맨 위 카드 9장 중에서 비[[정예]] 적을 하나 찾아서 뽑고, 그 적의 인쇄된 체력값만큼 자원을 획득합니다. 조우 덱을 섞습니다.",
+        "traits": "행운. 도박수."
     },
     {
         "code": "12052",
-        "flavor": "Now you see it. Now you don't.",
-        "name": "Prestidigitation",
-        "text": "Fast. Play only during your turn.\nPlay an [[Item]] asset from your hand, reducing its cost by 2. When your turn ends, return an [[Item]] asset you control to your hand.",
-        "traits": "Trick."
+        "flavor": "눈 깜짝할 사이. 사라집니다!",
+        "name": "손기술 묘기",
+        "text": "신속. 당신의 차례 동안에만 플레이할 수 있습니다.\n당신의 손에서 [[물품]] 자산 하나를 비용을 2 낮춰 플레이합니다. 당신의 차례가 끝날 때, 당신이 조종하는 [[물품]] 자산 하나를 당신의 손으로 되돌립니다.",
+        "traits": "속임수."
     },
     {
         "code": "12053",
-        "name": "Out of Sight",
-        "text": "Max 1 committed per skill test.\nIf this test is successful by 2 or more, the performing investigator may disengage from each enemy and move to a revealed connecting location.",
-        "traits": "Practiced."
+        "name": "시야 이탈",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 난이도를 넘어선 차이 2 이상으로 성공하면, 능력 테스트를 수행하는 조사자는 “모든 적으로부터 교전을 풀고 공개된 이어진 장소 한 곳으로 이동”해도 됩니다.",
+        "traits": "숙련."
     },
     {
         "code": "12054",
-        "flavor": "Worse than a kid in a candy shop.",
-        "name": "Sticky Fingers",
-        "text": "Fast. Limit 1 per investigator.\n[reaction] After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource.",
-        "traits": "Talent."
+        "flavor": "사탕 가게에서 눈 돌아간 꼬마보다도 손버릇을 참기 힘들다.",
+        "name": "나쁜 손버릇",
+        "text": "신속. 조사자당 1장 한정.\n[reaction] 당신이 적 하나를 회피하는 데 성공한 후, ‘나쁜 손버릇’을 소진합니다: 자원을 1개 획득합니다.",
+        "traits": "재능."
     },
     {
         "code": "12055",
-        "flavor": "Don't forget to check the pockets.",
-        "name": "Decisive Strike",
-        "text": "<b>Fight</b> ([combat]). You get +2 [combat] and deal +1 damage for this attack. If this attack defeats an enemy, gain 5 resources.",
-        "traits": "Tactic. Gambit."
+        "flavor": "주머니를 뒤지는 것을 빼먹지 말 것.",
+        "name": "결정타",
+        "text": "<b>전투</b>([combat]). 당신은 이번 공격에서 +2 [combat]을 얻고 +1 피해를 줍니다. 이번 공격이 적 하나를 쓰러뜨리면, 자원을 5개 획득합니다.",
+        "traits": "전술. 도박수."
+    },
+    {
+        "code": "12056",
+        "flavor": "중요한 것이 무엇인지 꿰뚫어 보는 안목은 한참 전에 잃어버렸다.",
+        "name": "하루 벌어 하루 살기",
+        "text": "영속.\n당신은 모든 게임에서 추가로 자원을 2개 더 가지고 시작합니다.",
+        "traits": "재능."
     },
     {
         "code": "12057",
-        "name": "Out of Sight",
-        "text": "Max 1 committed per skill test.\nIf this test is successful by 1 or more, the performing investigator may disengage from each enemy and move to a revealed location up to 2 connections away.",
-        "traits": "Practiced. Expert."
+        "name": "시야 이탈",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 난이도를 넘어선 차이 1 이상으로 성공하면, 능력 테스트를 수행하는 조사자는 “모든 적으로부터 교전을 풀고 최대 2칸까지 떨어진 공개된 장소 한 곳으로 이동”해도 됩니다.",
+        "traits": "숙련. 전문화."
     },
     {
         "code": "12058",
-        "flavor": "\"To be createde of 3 partes aether, 2 cinnabar, and at least 3 pounds ophe rokket gatherede from ain hevenful mountain.\" -Alchemical Formula No VIII ca. 1660",
-        "name": "Cloak of Resonance",
-        "text": "[reaction] When horror is placed on Cloak of Resonance, exhaust it: Deal 1 damage to an enemy at your location.",
-        "traits": "Item. Clothing. Alchemy.",
-        "slot": "Body"
+        "flavor": "“제작 과정에서 삼 분의 에테르, 이 분의 진사, 하늘 닿은 산서 채집한 돌 삼 파운드 가량을 반드시 더하여 두시오.”",
+        "name": "반향의 망토",
+        "text": "[reaction] ‘반향의 망토’에 공포가 놓일 때, ‘반향의 망토’를 소진합니다: 당신이 위치한 장소에 있는 적 하나에게 피해를 1 줍니다.",
+        "traits": "물품. 옷. 연금술.",
+        "slot": "신체"
     },
     {
         "code": "12059",
-        "name": "Cosmic Flame",
-        "text": "Uses (3 charges).\n[action]: <b>Fight</b> ([willpower]). If you succeed, you may spend 1 charge to deal +1 damage for this attack. If you reveal a [skull] token during this test, remove 1 charge from Cosmic Flame (if you cannot, take 1 damage and discard this card).",
-        "traits": "Spell.",
-        "slot": "Arcane"
+        "name": "우주의 화염",
+        "text": "사용(충전 3회).\n[action]: <b>전투</b>([willpower]). 성공하면, 당신은 이번 공격에서 +1 피해를 주기 위해 충전을 1회 소비해도 됩니다. 이번 테스트 동안 당신이 [skull] 토큰을 하나 공개하면, ‘우주의 화염’에서 충전을 1회 제거합니다(그렇게 할 수 없다면, 피해를 1 받고 이 카드를 버립니다).",
+        "traits": "마법.",
+        "slot": "마법"
     },
     {
         "code": "12060",
-        "flavor": "\"You see these folks too? You never really get used to them.\"",
-        "name": "Jim Culver",
-        "subname": "Haunted Musician",
-        "text": "You get +1 [willpower].\n[reaction] After you take damage and/or horror, exhaust Jim Culver: Draw 1 card.",
-        "traits": "Ally. Performer.",
-        "slot": "Ally"
+        "flavor": "“그대에게도 이들이 보이오? 결단코 익숙해지지 않을 거요.”",
+        "name": "짐 컬버",
+        "subname": "망자를 보는 음악가",
+        "text": "당신은 +1 [willpower]를 얻습니다.\n[reaction] 당신이 피해 그리고/또는 공포를 받은 후, ‘짐 컬버’를 소진합니다: 카드를 1장 뽑습니다.",
+        "traits": "조력자. 공연자.",
+        "slot": "조력자"
     },
     {
         "code": "12061",
-        "name": "Lucky Charm",
-        "text": "Uses (4 charges).\n[fast] Spend 1 charge and exhaust Lucky Charm: Move 1 damage or 1 horror from a card at your location to a card you control <i>(with a health or sanity value)</i>.",
-        "traits": "Item. Charm. Blessed.",
-        "slot": "Accessory"
+        "name": "행운의 증표",
+        "text": "사용(충전 4회).\n[fast] 충전을 1회 소비하고 ‘행운의 증표’를 소진합니다: 당신이 위치한 장소에 있는 카드 하나에게서 피해 1 또는 공포 1을 당신이 조종하는 카드 하나에게로 이동시킵니다<i>(단, 각기 체력 또는 정신력을 가진 카드로만)</i>.",
+        "traits": "물품. 부적. 축복받은.",
+        "slot": "액세서리"
     },
     {
         "code": "12062",
-        "name": "Second Sight",
-        "text": "Uses (3 charges).\n[action]: <b>Investigate</b> ([willpower]). If you succeed, you may spend 1 charge to discover 1 additional clue at your location. If you reveal a [cultist] token during this test, remove 1 charge from Second Sight (if you cannot, take 1 horror and discard this card).",
-        "traits": "Spell.",
-        "slot": "Arcane"
+        "name": "투시력",
+        "text": "사용(충전 3회).\n[action]: <b>조사</b>([willpower]). 성공하면, 당신은 자신이 위치한 장소에서 추가로 단서를 1개 더 발견하기 위해 충전을 1회 소비해도 됩니다. 이번 테스트 동안 당신이 [cultist] 토큰을 하나 공개하면, ‘투시력’에서 충전을 1회 제거합니다(그렇게 할 수 없다면, 공포를 1 받고 이 카드를 버립니다).",
+        "traits": "마법.",
+        "slot": "마법"
     },
     {
         "code": "12063",
-        "name": "Spiritual Intuition",
-        "text": "[fast] Spend 1 resource: You get +1 [willpower] for this skill test (+2 [willpower] instead if this test is on a [[Spell]] or [[Ritual]] card).\n[fast] Spend 1 resource: You get +1 [combat] for this skill test (+2 [combat] instead if this test is on a [[Spell]] or [[Ritual]] card).",
-        "traits": "Talent."
+        "name": "영적 직관력",
+        "text": "[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [willpower]를 얻습니다(이번 능력 테스트가 [[마법]] 또는 [[의식]] 카드에 있는 테스트라면, 그 대신 +2 [willpower]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [combat]을 얻습니다(이번 능력 테스트가 [[마법]] 또는 [[의식]] 카드에 있는 테스트라면, 그 대신 +2 [combat]).",
+        "traits": "재능."
+    },
+    {
+        "code": "12064",
+        "name": "불길한 예감",
+        "text": "신속. 아무 [fast] 기회 동안 플레이할 수 있습니다. ‘불길한 예감’을 플레이 영역에 두고, 혼돈 주머니에서 무작위 토큰 1개를 ‘불길한 예감’에 봉인합니다.\n<b>강제</b> - 혼돈 주머니에서 토큰 하나가 공개되려 할 때: 그 대신, 이 카드에 봉인된 토큰이 방금 공개된 것처럼 해결합니다. 그런 다음, 해당 토큰을 해방하고 ‘불길한 예감’을 버립니다.",
+        "traits": "예지."
+    },
+    {
+        "code": "12065",
+        "name": "보호의 진",
+        "text": "신속. 당신이 약점이 아닌 음모 카드를 뽑았을 때 플레이할 수 있습니다.\n그 카드의 폭로 효과를 취소하고 공포를 1 받습니다.",
+        "traits": "마법. 영혼."
     },
     {
         "code": "12066",
-        "flavor": "In the cosmos, all are one. In the void, all is none.",
-        "name": "Will of the Cosmos",
-        "text": "Place 1 doom on a player card you control. Then, discover 1 clue at your location and 1 clue at another revealed location.",
-        "traits": "Insight. Augury."
+        "flavor": "우주에서는 모든 것이 하나요. 공허에서는 모든 것이 무위니.",
+        "name": "우주의 의지",
+        "text": "당신이 조종하는 플레이어 카드 하나에 파멸을 1개 놓습니다. 그런 다음, 당신이 위치한 장소에서 단서를 1 개, 그리고 다른 공개된 장소 한 곳에서 단서를 1개 발견합니다.",
+        "traits": "통찰. 예지."
     },
     {
         "code": "12067",
-        "flavor": "By the power of the ancients am I reborn anew.",
-        "name": "Soul Link",
-        "text": "As an additional cost to commit Soul Link, take 1 horror.",
-        "traits": "Innate. Spell."
+        "flavor": "고대의 권능을 불러일으켜, 나는 새로 태어나리.",
+        "name": "영혼 결속",
+        "text": "‘영혼 결속’을 소모하기 위한 추가 비용으로, 공포를 1 받습니다.",
+        "traits": "본성. 마법."
     },
     {
         "code": "12068",
-        "name": "Mask of Silenus",
-        "subname": "Face of the Void",
-        "text": "Uses (3 charges).\n[reaction] When you would reveal a chaos token, spend 1 charge: Reveal 1 additional token. Choose 1 of those tokens to resolve and ignore the other. If you resolved a token with a symbol, take 1 horror.",
-        "traits": "Item. Mask. Relic. Cursed.",
-        "slot": "Head"
+        "name": "실레노스의 가면",
+        "subname": "공허의 면모",
+        "text": "사용(충전 3회).\n[reaction] 당신이 혼돈 토큰을 하나 공개하려 할 때, 충전을 1회 소비합니다: 추가로 토큰을 하나 더 공개합니다. 그중 1개를 선택해서 해결하고 나머지는 무시합니다. 당신이 기호 토큰을 해결했다면, 공포를 1 받습니다.",
+        "traits": "물품. 가면. 유물. 저주받은.",
+        "slot": "머리"
+    },
+    {
+        "code": "12069",
+        "flavor": "우리가 이 어둠 속에서 굳건히 버텨야만, 다음 날 떠오르는 태양을 볼 수 있다.",
+        "name": "용맹",
+        "text": "이번 능력 테스트가 성공하면, 공포를 1 회복합니다(난이도를 넘어선 차이 2 이상으로 성공하면, 그 대신 공포를 2 회복합니다).",
+        "traits": "본성. 단련된."
     },
     {
         "code": "12070",
-        "name": "Augur of Elokoss",
-        "text": "<b>Investigate</b> ([intellect]). Add your [willpower] to your [intellect] for this investigation. If you succeed, discover 1 additional clue at your location. If you succeed and a token with a symbol was revealed during this test, you may discard a [[Terror]] or [[Hex]] treachery from any investigator's threat area.",
-        "traits": "Spell. Augury."
+        "name": "엘로코스의 전조",
+        "text": "<b>조사</b>([intellect]). 이번 조사에서 당신의 [intellect]에 당신의 [willpower]를 추가합니다. 성공하면, 당신이 위치한 장소에서 추가로 단서를 1개 더 발견합니다. 이번 테스트 동안 기호 토큰이 공개되었고 성공했다면, 당신은 아무 조사자 한 명의 위협 영역에서 [[두려움]] 또는 [[사술]] 음모를 하나 버려도 됩니다.",
+        "traits": "마법. 예지."
     },
     {
         "code": "12071",
-        "name": "Cosmic Flame",
-        "text": "Uses (4 charges).\n[action]: <b>Fight</b> ([willpower]). You get +2 [willpower] and deal +1 damage for this attack. If you succeed, you may spend 1 charge to deal 1 damage to an enemy at your location. If you reveal a [skull] token during this test, remove 1 charge from Cosmic Flame (if you cannot, take 1 damage and discard this card).",
-        "traits": "Spell.",
-        "slot": "Arcane"
+        "name": "우주의 화염",
+        "text": "사용(충전 4회).\n[action]: <b>전투</b>([willpower]). 당신은 이번 공격에서 +2 [willpower]를 얻고 +1 피해를 줍니다. 성공하면, 당신은 자신이 위치한 장소에 있는 적 하나에게 피해를 1 주기 위해 충전을 1회 소비해도 됩니다. 이번 테스트 동안 당신이 [skull] 토큰을 하나 공개하면, ‘우주의 화염’에서 충전을 1회 제거합니다(그렇게 할 수 없다면, 피해를 1 받고 이 카드를 버립니다).",
+        "traits": "마법.",
+        "slot": "마법"
     },
     {
         "code": "12072",
-        "flavor": "\"I've had way worse, pal.\"",
-        "name": "Aleksey Saburov",
-        "subname": "Always on the Mend",
-        "text": "[reaction] When your turn begins: Heal 1 damage or 1 horror from Aleksey Saburov.",
-        "traits": "Ally.",
-        "slot": "Ally"
+        "flavor": "“형씨, 이 정도는 별것도 아니라고.”",
+        "name": "알렉세이 사부로프",
+        "subname": "언제나 회복 중",
+        "text": "[reaction] 당신의 차례를 시작할 때: ‘알렉세이 사부로프’에게서 피해를 1 또는 공포를 1 회복시킵니다.",
+        "traits": "조력자.",
+        "slot": "조력자"
+    },
+    {
+        "code": "12073",
+        "name": "붕대",
+        "text": "사용(소모품 3개). ‘붕대’에 소모품이 없다면, 이 카드를 버립니다.\n[reaction] 당신이 위치한 장소에 있는 조사자 한 명 또는 [[조력자]] 자산 하나가 피해를 1 이상 받은 후, 소모품을 1개 소비합니다: 그 카드에게서 피해를 1 회복시킵니다.",
+        "traits": "물품."
     },
     {
         "code": "12074",
-        "name": "Hunter's Instinct",
-        "text": "Limit 1 per investigator. Uses (3 supplies). If there are no supplies on Hunter's Instinct, discard it.\n[reaction] After you engage an enemy, spend 1 supply and exhaust Hunter's Instinct: Add a level 0 event in your discard pile to your hand.",
-        "traits": "Talent."
+        "name": "사냥꾼의 본능",
+        "text": "조사자당 1장 한정. 사용(소모품 3개). ‘사냥꾼의 본능’에 소모품이 없다면, 이 카드를 버립니다.\n[reaction] 당신이 적 하나와 교전한 후, 소모품을 1개 소비하고 ‘사냥꾼의 본능’을 소진합니다: 당신의 버린 카드 더미에 있는 레벨 0 이벤트 하나를 당신의 손으로 가져옵니다.",
+        "traits": "재능."
     },
     {
         "code": "12075",
-        "flavor": "You keep finding things you thought you'd lost in those deep pockets.",
-        "name": "Jumpsuit",
-        "text": "[fast] During your turn, discard Jumpsuit: Choose a [[Tool]] or [[Weapon]] asset in your discard pile and add it to your hand.",
-        "traits": "Item. Clothing.",
-        "slot": "Body"
+        "flavor": "잃어버린 줄 알았던 것들이 자꾸 주머니 깊숙한 곳에서 튀어나왔다.",
+        "name": "점프 수트",
+        "text": "[fast] 당신의 차례 동안, ‘점프 수트’를 버립니다: 당신의 버린 카드 더미에 있는 [[도구]] 또는 [[무기]] 자산을 하나 선택해서 당신의 손으로 가져옵니다.",
+        "traits": "물품. 옷.",
+        "slot": "신체"
     },
     {
         "code": "12076",
-        "name": "Levelheaded",
-        "text": "[fast] Spend 1 resource: You get +1 [willpower] for this skill test (+2 [willpower] instead if this test is on a scenario card).\n[fast] Spend 1 resource: You get +1 [agility] for this skill test (+2 [agility] instead if this test is on a scenario card).",
-        "traits": "Talent."
+        "name": "냉철한 판단력",
+        "text": "[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [willpower]를 얻습니다(이번 능력 테스트가 시나리오 카드에 있는 테스트라면, 그 대신 +2 [willpower]).\n[fast] 자원을 1개 소비합니다: 당신은 이번 능력 테스트에서 +1 [agility]을 얻습니다(이번 능력 테스트가 시나리오 카드에 있는 테스트라면, 그 대신 +2 [agility]).",
+        "traits": "재능."
+    },
+    {
+        "code": "12077",
+        "name": "도축용 칼",
+        "text": "[action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻습니다(당신의 남은 정신력이 3 이하라면, 그 대신 +2 [combat]). 이번 공격이 적 하나를 쓰러뜨리면, 당신은 공포를 1 회복해도 됩니다.\n[reaction] 당신이 위의 [action] 기능을 격발할 때, 공포를 1 받습니다: 이번 공격은 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 근접.",
+        "slot": "손"
+    },
+    {
+        "code": "12078",
+        "flavor": "“이것 좀 봐!” “글쎄, 이것 좀 보라고…”",
+        "name": "“이것 좀 봐!”",
+        "text": "신속. 당신이 조사하는 동안, 난이도에 모자란 차이 2 이하로 능력 테스트에 실패한 후 플레이할 수 있습니다.\n당신이 위치한 장소에서 단서를 2개 발견합니다.",
+        "traits": "행운."
     },
     {
         "code": "12079",
-        "name": "\"Shove off!\"",
-        "text": "<b>Evade</b> ([agility]). If you succeed, deal 1 damage to the evaded enemy. If you fail, return \"Shove off!\" to your hand at the end of your turn.",
-        "traits": "Tactic."
+        "name": "“썩 꺼져!”",
+        "text": "<b>회피</b>([agility]). 성공하면, 회피된 적에게 피해를 1 줍니다. 실패하면, 당신의 차례 끝에 ‘썩 꺼져!’를 당신의 손으로 되돌립니다.",
+        "traits": "전술."
     },
     {
         "code": "12080",
-        "name": "Slippery",
-        "text": "If this skill test is successful while evading a non-[[Elite]] enemy, that enemy does not ready during the next upkeep phase.",
-        "traits": "Practiced."
+        "name": "약삭빠름",
+        "text": "비[[정예]] 적을 하나 회피하는 동안, 이번 능력 테스트가 성공하면, 해당 적은 다음 정리 단계 동안 준비 상태가 되지 않습니다.",
+        "traits": "숙련."
     },
     {
         "code": "12081",
-        "name": "Timely Intervention",
-        "text": "Max 1 committed per skill test.\nYou may commit Timely Intervention from your hand after revealing chaos tokens during a skill test you are performing.",
-        "traits": "Fortune."
+        "name": "시의적절한 개입",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n당신이 수행하는 능력 테스트 동안, 혼돈 토큰을 공개한 후, 당신은 자신의 손에서 ‘시의적절한 개입’을 소모해도 됩니다.",
+        "traits": "행운."
     },
     {
         "code": "12082",
-        "name": "Scrape By",
-        "text": "Fast. Play when you would fail a skill test during which a non-[auto_fail] token was revealed.\nYou succeed at that skill test by 0 instead. If a token with a symbol was revealed during that skill test, take 1 horror.",
-        "traits": "Fortune."
+        "name": "구사일생",
+        "text": "신속. [auto_fail]가 아닌 토큰이 공개된 능력 테스트 동안, 당신이 능력 테스트에 실패하려 할 때 플레이할 수 있습니다.\n그 대신, 당신은 해당 능력 테스트에 난이도를 넘어선 차이 0으로 성공합니다. 해당 능력 테스트 동안 기호 토큰이 공개되었다면, 공포를 1 받습니다.",
+        "traits": "행운."
     },
     {
         "code": "12083",
-        "name": "Old Compass",
-        "text": "[action]: <b>Investigate</b> ([intellect]). Your location gets -1 shroud for this investigation. If you fail, you may exhaust Old Compass to attempt this test again. If you do, your location gets -2 shroud for this investigation, instead.",
-        "traits": "Item. Tool.",
-        "slot": "Hand"
+        "name": "낡은 나침반",
+        "text": "[action]: <b>조사</b>([intellect]). 이번 조사에서 당신이 위치한 장소는 -1 장막값을 얻습니다. 실패하면, 당신은 이번 테스트를 한 번 더 시도하기 위해 ‘낡은 나침반’을 소진해도 됩니다. 그렇게 했다면, 이번 조사에서 당신이 위치한 장소는 -1 장막값 대신 -2 장막값을 얻습니다.",
+        "traits": "물품. 도구.",
+        "slot": "손"
     },
     {
         "code": "12084",
-        "flavor": "Nobody knows what you'll do if you're pushed past your limits.",
-        "name": "On the Brink",
-        "text": "Max 1 committed per skill test.\nIf this test fails, return each other card committed to this test to its owner's hand and draw 1 card.",
-        "traits": "Gambit. Desperate."
+        "flavor": "당신이 한계를 넘어선다면 어떤 일이 벌어질지는 그 누구도 모른다.",
+        "name": "벼랑 끝에서",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 실패하면, 이번 테스트에 소모되었던 다른 모든 카드를 그 소유자의 손으로 되돌리고 카드를 1장 뽑습니다.",
+        "traits": "도박수. 절박함."
     },
     {
         "code": "12085",
-        "name": "Meat Cleaver",
-        "text": "[action]: <b>Fight</b> ([combat]). You get +2 [combat] for this attack (+3 [combat] instead if you have 3 or fewer remaining sanity). If this attack defeats an enemy, you may heal 1 horror.\n[reaction] When you trigger the above [action] ability, take 1 horror: This attack deals +1 damage.",
-        "traits": "Item. Weapon. Melee.",
-        "slot": "Hand"
+        "name": "도축용 칼",
+        "text": "[action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +2 [combat]을 얻습니다 (당신의 남은 정신력이 3 이하라면, 그 대신 +3 [combat]). 이번 공격이 적 하나를 쓰러뜨리면, 당신은 공포를 1 회복해도 됩니다.\n[reaction] 당신이 위의 [action] 기능을 격발할 때, 공포를 1 받습니다: 이번 공격은 +1 피해를 줍니다.",
+        "traits": "물품. 무기. 근접.",
+        "slot": "손"
     },
     {
         "code": "12086",
-        "flavor": "It was cheap whiskey, anyway.",
-        "name": "Broken Bottle",
-        "text": "[action]: <b>Fight</b> ([combat]). You get +1 [combat] for this attack. If you succeed, you may discard Broken Bottle to deal +1 damage for this attack.",
-        "traits": "Item. Weapon. Melee. Improvised.",
-        "slot": "Hand"
+        "flavor": "그래봤자 싸구려 위스키였잖아.",
+        "name": "깨진 병",
+        "text": "[action]: <b>전투</b>([combat]). 당신은 이번 공격에서 +1 [combat]을 얻습니다. 성공하면, 당신은 이번 공격에서 +1 피해를 주기 위해 ‘깨진 병’을 버려도 됩니다.",
+        "traits": "물품. 무기. 근접. 즉흥.",
+        "slot": "손"
     },
     {
         "code": "12087",
-        "flavor": "A little style goes a long way.",
-        "name": "Fedora",
-        "traits": "Item. Apparel. Headwear.",
-        "slot": "Head"
+        "flavor": "약간의 멋 부림이 큰 차이를 만드는 법이다.",
+        "name": "중절모",
+        "traits": "물품. 복식. 모자.",
+        "slot": "머리"
     },
     {
         "code": "12088",
-        "flavor": "Works in any situation, and the batteries never run out!\n- Schoffner's Catalogue, Spring 1927 ed.",
-        "name": "Hand-Crank Flashlight",
-        "text": "[action]: <b>Investigate</b> ([intellect]). You get +1 [intellect] for this test. If you succeed, you may discard Hand-Crank Flashlight for your location to get -1 shroud until the end of the round.",
-        "traits": "Item. Tool.",
-        "slot": "Hand"
+        "flavor": "언제 어디서나 환하게! 전지가 닳을 걱정도 그만!",
+        "name": "자가발전 손전등",
+        "text": "[action]: <b>조사</b>([intellect]). 당신은 이번 테스트에서 +1 [intellect]을 얻습니다. 성공하면, 당신은 이번 라운드가 끝날 때까지 당신이 위치한 장소가 -1 장막값을 얻게 하기 위해 ‘자가발전 손전등’을 버려도 됩니다.",
+        "traits": "물품. 도구.",
+        "slot": "손"
+    },
+    {
+        "code": "12089",
+        "flavor": "아무리 준비해도 부족하다.",
+        "name": "비상 물자",
+        "text": "자원을 3개 획득합니다.",
+        "traits": "보급."
+    },
+    {
+        "code": "12090",
+        "flavor": "“따로 떨어지면 죽음을 면치 못할 거야. 하지만 함께라면… 그 위협을 막아낼 수 있을지도 몰라.”",
+        "name": "배짱",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 성공하면, 능력 테스트를 수행하는 조사자는 카드를 1장 뽑습니다.",
+        "traits": "본성."
+    },
+    {
+        "code": "12091",
+        "flavor": "얼핏 보기에는 식은 죽 먹기인 것처럼 선보이기만 하면 장땡이다.",
+        "name": "손재주",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 성공하면, 능력 테스트를 수행하는 조사자는 카드를 1장 뽑습니다.",
+        "traits": "본성."
+    },
+    {
+        "code": "12092",
+        "flavor": "자비는 없다!",
+        "name": "제압",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 성공하면, 능력 테스트를 수행하는 조사자는 카드를 1장 뽑습니다.",
+        "traits": "숙련."
+    },
+    {
+        "code": "12093",
+        "flavor": "드디어 찾았다!",
+        "name": "통찰력",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.\n이번 테스트가 성공하면, 능력 테스트를 수행하는 조사자는 카드를 1장 뽑습니다.",
+        "traits": "숙련."
+    },
+    {
+        "code": "12094",
+        "flavor": "더는 달아나지 않겠어.",
+        "name": "뜻밖의 용기",
+        "text": "능력 테스트당 최대 1장 소모할 수 있습니다.",
+        "traits": "본성."
+    },
+    {
+        "code": "12095",
+        "flavor": "당신이 매력을 발휘한다면, 온 마을을 환히 밝히리라.",
+        "name": "카리스마",
+        "text": "영속.\n당신에게 조력자 슬롯이 1칸 추가됩니다.",
+        "traits": "재능."
+    },
+    {
+        "code": "12096",
+        "flavor": "모든 수단과 방법을 동원해서라도, 그 어떤 고대의 보물도 남겨 두고 떠나지 않으리.",
+        "name": "유물 사냥꾼",
+        "text": "영속.\n당신에게 액세서리 슬롯이 1칸 추가됩니다.",
+        "traits": "재능."
+    },
+    {
+        "code": "12097",
+        "flavor": "잠깐… 여기가 어디지? 난 뭘 하고 있었던 거야?",
+        "name": "기억상실",
+        "text": "<b>폭로</b> - 당신의 손에서 카드를 1장만 남기고, 나머지 모든 카드를 선택해서 버립니다.",
+        "traits": "정신이상."
     },
     {
         "code": "12098",
-        "name": "The Gold Bug",
-        "text": "<b>Revelation</b> - Put The Gold Bug into play in your threat area. It cannot leave play except by the [action] ability below.\nYou get -1 health and -1 sanity.\n[action]: Shuffle the Gold Bug into your deck.",
-        "traits": "Item. Relic. Alchemy. Cursed.",
-        "slot": "Accessory"
+        "name": "황금 벌레",
+        "text": "<b>폭로</b> - ‘황금 벌레’를 플레이 영역 중 당신의 위협 영역에 둡니다. 이 카드는 아래의 [action] 기능 외의 방법으로는 플레이 영역에서 나갈 수 없습니다.\n당신은 -1 체력과 -1 정신력을 얻습니다.\n[action]: ‘황금 벌레’를 당신의 덱에 섞어넣습니다.",
+        "traits": "물품. 유물. 연금술. 저주받은.",
+        "slot": "액세서리"
     },
     {
         "code": "12099",
-        "name": "The Nameless Lurker",
-        "text": "Aloof.\n<b>Spawn</b> - Farthest empty location.\n<b>Forced</b> - When the investigation phase ends, if The Nameless Lurker is ready and has no doom on it: Place 1 doom on it.",
-        "traits": "Humanoid. Monster."
+        "name": "정체불명의 잠복자",
+        "text": "냉담한.\n<b>출현</b> - 가장 먼 텅 빈 장소.\n<b>강제</b> - 조사 단계가 끝날 때, ‘정체불명의 잠복자’가 준비 상태이고 이 적에게 놓인 파멸이 없다면: 이 적에게 파멸을 1개 놓습니다.",
+        "traits": "인간형. 괴물."
+    },
+    {
+        "code": "12100",
+        "flavor": "“내가 영웅이 될 시간인가!”",
+        "name": "지나친 열정",
+        "text": "<b>폭로</b> - 조우 덱 맨 위 카드를 1장 뽑습니다. 그 카드는 ‘급증’ 키워드를 획득합니다.",
+        "traits": "결함."
+    },
+    {
+        "code": "12101",
+        "flavor": "이 소리는 뭐지?",
+        "name": "편집증",
+        "text": "<b>폭로</b> - 당신이 가진 자원을 모두 잃습니다.",
+        "traits": "정신이상."
     },
     {
         "code": "12102",
-        "name": "Pursued",
-        "text": "<b>Revelation</b> - Put Pursued into play in your threat area.\n<b>Forced</b> - After an enemy enters <i>(moves into or spawns at)</i> your location: Take 1 horror.\n[action][action]: Discard Pursued.",
-        "traits": "Terror."
+        "name": "추적당하다",
+        "text": "<b>폭로</b> - ‘추적당하다’를 플레이 영역 중 당신의 위협 영역에 둡니다.\n<b>강제</b> - 적 하나가 <i>(이동해 들어오거나 출현하여)</i> 당신이 위치한 장소에 들어온 후: 공포를 1 받습니다.\n[action][action]: ‘추적당하다’를 버립니다.",
+        "traits": "두려움."
     },
     {
         "code": "12103",
-        "name": "Syndicate Obligations",
-        "text": "<b>Revelation</b> - Put Syndicate Obligations into play in your threat area.\n<b>Forced</b> - After you spend 1 or more resources: Take 1 damage.\n[action][action]: Discard Syndicate Obligations.",
-        "traits": "Pact. Syndicate."
+        "name": "조직에 진 채무",
+        "text": "<b>폭로</b> - ‘조직에 진 채무’를 플레이 영역 중 당신의 위협 영역에 둡니다.\n<b>강제</b> - 당신이 자원을 1개 이상 소비한 후: 피해를 1 받습니다.\n[action][action]: ‘조직에 진 채무’를 버립니다.",
+        "traits": "계약. 조직원."
     },
     {
         "code": "12104",
-        "name": "Wounded",
-        "text": "<b>Revelation</b> - Put Wounded into play in your threat area.\n<b>Forced</b> - The first time you move each turn: Take 1 damage.\n[action][action]: Discard Wounded.",
-        "traits": "Injury."
+        "name": "심각한 상처",
+        "text": "<b>폭로</b> - ‘심각한 상처’를 플레이 영역 중 당신의 위협 영역에 둡니다.\n<b>강제</b> - 차례마다 당신이 처음으로 이동할 시: 피해를 1 받습니다.\n[action][action]: ‘심각한 상처’를 버립니다.",
+        "traits": "부상."
     }
 ]
