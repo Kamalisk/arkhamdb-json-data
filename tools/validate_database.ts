@@ -517,6 +517,7 @@ const allSchemaFilenames = [
     "faction_schema.json",
     "pack_schema.json",
     "type_schema.json",
+    "encounters_schema.json",
     "taboos_schema.json",
     "game_scenery_translation_schema.json",
     "translated_card_schema.json",
@@ -567,6 +568,7 @@ const [
     findClassSchemaErrors,
     findPackSchemaErrors,
     findTypeSchemaErrors,
+    findEncountersSchemaErrors,
     findTaboosSchemaErrors,
     findGameSceneryTranslationsSchemaErrors,
     findTranslatedCardSchemaErrors,
@@ -634,13 +636,15 @@ const CYCLES_JSON = "cycles.json";
 const CLASSES_JSON = "factions.json";
 const PACKS_JSON = "packs.json";
 const TYPES_JSON = "types.json";
+const ENCOUNTERS_JSON = "encounters.json";
 const TABOOS_JSON = "taboos.json";
 
-const [cyclesP, classesP, packsP, typesP, taboosP] = [
+const [cyclesP, classesP, packsP, typesP, encountersP, taboosP] = [
     CYCLES_JSON,
     CLASSES_JSON,
     PACKS_JSON,
     TYPES_JSON,
+    ENCOUNTERS_JSON,
     TABOOS_JSON,
 ].map((filename) => loadJSONFile(filename, ARKHAM_LCG_FILE_DATABASE_BASE_PATH));
 
@@ -693,6 +697,20 @@ operationsSynchronize.push(
             const errs = findTypesSchemaErrors(types, TYPES_JSON);
             if (errs) {
                 errs.forEach((err) => validationErrors.add(err));
+            }
+        })
+        .catch((e) => {
+            e.message = `Error with ${TYPES_JSON} (${e.message})`;
+            validationErrors.add(e);
+        })
+);
+
+operationsSynchronize.push(
+    encountersP
+        .then((encounters) => {
+            const errs = findEncountersSchemaErrors(encounters);
+            if (errs) {
+                errs.forEach((err) => validationErrors.add(ArkhamLCGDatabaseError.fromAjvErrorObject(err, ENCOUNTERS_JSON)));
             }
         })
         .catch((e) => {

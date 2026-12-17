@@ -1,0 +1,20 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://arkham-horror-lcg-schemas.invalid/schema/encounters_schema.json",
+    "type": "array",
+    "items": {
+        "type": "object",
+        "required": ["code", "name"],
+        "additionalProperties": false,
+        "properties": {
+            "code": {
+                "minLength": 1,
+                "type": "string"
+            },
+            "name": {
+                "minLength": 1,
+                "type": "string"
+            }
+        }
+    }
+}
