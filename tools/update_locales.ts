@@ -1,14 +1,14 @@
 //merge data files from default English with each locale found in translations directory
 
-import { mkdir } from 'fs/promises';
+import { mkdir } from 'node:fs/promises';
 import fs from 'fs';
-import path from 'path';
+import {join, dirname} from 'node:path';
 import _ from 'lodash';
 
 const [bin, script, locale] = process.argv;
 
-const arkhamDatabaseRootPath = path.join(import.meta.dirname, '..');
-const i18nDir = path.join(arkhamDatabaseRootPath, 'translations');
+const arkhamDatabaseRootPath = join(import.meta.dirname, '..');
+const i18nDir = join(arkhamDatabaseRootPath, 'translations');
 const things = ['cycles', 'encounters', 'factions', 'packs', 'types', 'subtypes', 'campaigns', 'scenarios'];
 
 const stripProps = (json: any, props: string[]) => _.map(json, item => _.pick(item, props));
@@ -17,7 +17,7 @@ const loadThings = function(root: string) {
     const result: any = {};
     for (let thing of things) {
         const file = `${thing}.json`;
-        const filepath = path.join(root, file);
+        const filepath = join(root, file);
         try {
             const json = JSON.parse(fs.readFileSync(filepath, 'utf-8'));
             result[file] = stripProps(json, ["code", "name"]);
@@ -29,7 +29,7 @@ const loadThings = function(root: string) {
 
 const loadCards = function(root: string) {
     const result: any = {};
-    const localeRoot = path.join(root, 'pack');
+    const localeRoot = join(root, 'pack');
     try {
         fs.mkdirSync(localeRoot);
     } catch (error3) {}
@@ -38,35 +38,35 @@ const loadCards = function(root: string) {
         var error, fileContents, json;
         if (file.endsWith('.DS_Store')) { continue; }
 
-        const stat = fs.statSync(path.join(localeRoot, file));
+        const stat = fs.statSync(join(localeRoot, file));
         if (stat.isDirectory()) {
-            const pack_files = fs.readdirSync(path.join(localeRoot, file));
+            const pack_files = fs.readdirSync(join(localeRoot, file));
             for (let pack_file of pack_files) {
                 if (!pack_file.endsWith('.json')) { continue; }
                 //console.log "Reading #{path.join(localeRoot, file, pack_file)}"
-                fileContents = fs.readFileSync(path.join(localeRoot, file, pack_file), 'utf-8');
+                fileContents = fs.readFileSync(join(localeRoot, file, pack_file), 'utf-8');
                 if (!!fileContents.trim()) {
                     try {
                         json = JSON.parse(fileContents);
                         json = json.filter((card: any) => !!!card.duplicate_of);
-                        result[`${path.join(file, pack_file)}`] = stripProps(json, ['code', 'flavor', 'name', 'subname', 'customization_text', 'customization_change', 'text', 'traits', 'back_name', 'back_flavor', 'back_text', 'slot']);
+                        result[`${join(file, pack_file)}`] = stripProps(json, ['code', 'flavor', 'name', 'subname', 'customization_text', 'customization_change', 'text', 'traits', 'back_name', 'back_flavor', 'back_text', 'slot']);
                     } catch (error1) {
                         error = error1;
-                        console.error(`Failed to parse JSON for file: ${path.join(localeRoot, file)}`);
+                        console.error(`Failed to parse JSON for file: ${join(localeRoot, file)}`);
                         console.error(error);
                     }
                 }
             }
         } else {
             //console.log "Reading regular #{path.join(localeRoot, file)}"
-            fileContents = fs.readFileSync(path.join(localeRoot, file), 'utf-8');
+            fileContents = fs.readFileSync(join(localeRoot, file), 'utf-8');
             if (!!fileContents.trim()) {
                 try {
                     json = JSON.parse(fileContents);
                     result[file] = stripProps(json, ['code', 'flavor', 'name', 'subname', 'customization_text', 'customization_change', 'text', 'traits', 'back_name', 'back_flavor', 'back_text', 'slot']);
                 } catch (error2) {
                     error = error2;
-                    console.error(`Failed to parse JSON for file: ${path.join(localeRoot, file)}`);
+                    console.error(`Failed to parse JSON for file: ${join(localeRoot, file)}`);
                     console.error(error);
                 }
             }
@@ -91,7 +91,7 @@ for (let code of codes) {
     if ((locale == null) || (code === locale)) {var file, target;
     
         console.log(`Updating locale '${code}'...`);
-        const localeRoot = path.join(i18nDir, code);
+        const localeRoot = join(i18nDir, code);
 
         const l_things = loadThings(localeRoot);
         const l_cards = loadCards(localeRoot);
@@ -100,8 +100,8 @@ for (let code of codes) {
         const m_cards = merge_data(cards_en, l_cards);
 
         for (file of _.keys(m_things)) {
-            target = path.join(localeRoot, file);
-            await mkdir(path.dirname(target), {recursive: true});
+            target = join(localeRoot, file);
+            await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_things[file], m_things[file])) {
                 fs.writeFileSync(target, JSON.stringify(m_things[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
@@ -109,8 +109,8 @@ for (let code of codes) {
         }
 
         for (file of _.keys(m_cards)) {
-            target = path.join(localeRoot, 'pack', file);
-            await mkdir(path.dirname(target), {recursive: true});
+            target = join(localeRoot, 'pack', file);
+            await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_cards[file], m_cards[file])) {
                 fs.writeFileSync(target, JSON.stringify(m_cards[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
