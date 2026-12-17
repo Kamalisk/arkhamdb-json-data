@@ -19,7 +19,7 @@ const loadThings = function(root) {
         const file = `${thing}.json`;
         const filepath = path.join(root, file);
         try {
-            const json = JSON.parse(fs.readFileSync(filepath, 'UTF-8'));
+            const json = JSON.parse(fs.readFileSync(filepath, 'utf-8'));
             result[file] = stripProps(json, ["code", "name"]);
         } catch (error) {}
     }
@@ -44,7 +44,7 @@ const loadCards = function(root) {
             for (let pack_file of pack_files) {
                 if (!pack_file.endsWith('.json')) { continue; }
                 //console.log "Reading #{path.join(localeRoot, file, pack_file)}"
-                fileContents = fs.readFileSync(path.join(localeRoot, file, pack_file), 'UTF-8');
+                fileContents = fs.readFileSync(path.join(localeRoot, file, pack_file), 'utf-8');
                 if (!!fileContents.trim()) {
                     try {
                         json = JSON.parse(fileContents);
@@ -59,7 +59,7 @@ const loadCards = function(root) {
             }
         } else {
             //console.log "Reading regular #{path.join(localeRoot, file)}"
-            fileContents = fs.readFileSync(path.join(localeRoot, file), 'UTF-8');
+            fileContents = fs.readFileSync(path.join(localeRoot, file), 'utf-8');
             if (!!fileContents.trim()) {
                 try {
                     json = JSON.parse(fileContents);
