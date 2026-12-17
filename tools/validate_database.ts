@@ -518,6 +518,7 @@ const allSchemaFilenames = [
     "pack_schema.json",
     "type_schema.json",
     "encounters_schema.json",
+    "subtypes_schema.json",
     "taboos_schema.json",
     "game_scenery_translation_schema.json",
     "translated_card_schema.json",
@@ -569,6 +570,7 @@ const [
     findPackSchemaErrors,
     findTypeSchemaErrors,
     findEncountersSchemaErrors,
+    findSubtypesSchemaErrors,
     findTaboosSchemaErrors,
     findGameSceneryTranslationsSchemaErrors,
     findTranslatedCardSchemaErrors,
@@ -637,14 +639,16 @@ const CLASSES_JSON = "factions.json";
 const PACKS_JSON = "packs.json";
 const TYPES_JSON = "types.json";
 const ENCOUNTERS_JSON = "encounters.json";
+const SUBTYPES_JSON = "subtypes.json";
 const TABOOS_JSON = "taboos.json";
 
-const [cyclesP, classesP, packsP, typesP, encountersP, taboosP] = [
+const [cyclesP, classesP, packsP, typesP, encountersP, subtypesP, taboosP] = [
     CYCLES_JSON,
     CLASSES_JSON,
     PACKS_JSON,
     TYPES_JSON,
     ENCOUNTERS_JSON,
+    SUBTYPES_JSON,
     TABOOS_JSON,
 ].map((filename) => loadJSONFile(filename, ARKHAM_LCG_FILE_DATABASE_BASE_PATH));
 
@@ -707,14 +711,28 @@ operationsSynchronize.push(
 
 operationsSynchronize.push(
     encountersP
-        .then((encounters) => {
+        .then(encounters => {
             const errs = findEncountersSchemaErrors(encounters);
             if (errs) {
                 errs.forEach((err) => validationErrors.add(ArkhamLCGDatabaseError.fromAjvErrorObject(err, ENCOUNTERS_JSON)));
             }
         })
         .catch((e) => {
-            e.message = `Error with ${TYPES_JSON} (${e.message})`;
+            e.message = `Error with ${ENCOUNTERS_JSON} (${e.message})`;
+            validationErrors.add(e);
+        })
+);
+
+operationsSynchronize.push(
+    subtypesP
+        .then(subtypes => {
+            const errs = findSubtypesSchemaErrors(subtypes);
+            if (errs) {
+                errs.forEach((err) => validationErrors.add(ArkhamLCGDatabaseError.fromAjvErrorObject(err, SUBTYPES_JSON)));
+            }
+        })
+        .catch((e) => {
+            e.message = `Error with ${SUBTYPES_JSON} (${e.message})`;
             validationErrors.add(e);
         })
 );
