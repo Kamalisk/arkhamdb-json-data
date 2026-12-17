@@ -1,9 +1,9 @@
 //merge data files from default English with each locale found in translations directory
 
+import { mkdir } from 'fs/promises';
 import fs from 'fs';
 import path from 'path';
 import _ from 'lodash';
-import mkdirp from 'mkdirp';
 
 const [bin, script, locale] = process.argv;
 
@@ -101,7 +101,7 @@ for (let code of codes) {
 
         for (file of _.keys(m_things)) {
             target = path.join(localeRoot, file);
-            mkdirp.sync(path.dirname(target));
+            await mkdir(path.dirname(target), {recursive: true});
             if (!_.isEqual(l_things[file], m_things[file])) {
                 fs.writeFileSync(target, JSON.stringify(m_things[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
@@ -110,7 +110,7 @@ for (let code of codes) {
 
         for (file of _.keys(m_cards)) {
             target = path.join(localeRoot, 'pack', file);
-            mkdirp.sync(path.dirname(target));
+            await mkdir(path.dirname(target), {recursive: true});
             if (!_.isEqual(l_cards[file], m_cards[file])) {
                 fs.writeFileSync(target, JSON.stringify(m_cards[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
