@@ -82,8 +82,8 @@ const merge_data = function(defaultLocale: { [x: string]: any; }, locale: { [x: 
     return result;
 };
 
-const things_en = loadThings(arkhamDatabaseRootPath);
-const cards_en = loadCards(arkhamDatabaseRootPath);
+const things_en = await loadThings(arkhamDatabaseRootPath);
+const cards_en = await loadCards(arkhamDatabaseRootPath);
 
 const codes = await readdir(i18nDir);
 
