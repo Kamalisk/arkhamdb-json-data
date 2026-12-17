@@ -1,6 +1,8 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "https://arkham-horror-lcg-schemas.invalid/schema/type_schema.json",
+    "type": "object",
+    "required": ["code", "name"],
     "additionalProperties": false,
     "properties": {
         "code": {
@@ -11,7 +13,5 @@
             "minLength": 1,
             "type": "string"
         }
-    },
-    "required": ["code", "name"],
-    "type": "object"
+    }
 }
