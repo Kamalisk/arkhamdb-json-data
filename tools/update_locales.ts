@@ -11,10 +11,10 @@ const arkhamDatabaseRootPath = path.join(import.meta.dirname, '..');
 const i18nDir = path.join(arkhamDatabaseRootPath, 'translations');
 const things = ['cycles', 'encounters', 'factions', 'packs', 'types', 'subtypes', 'campaigns', 'scenarios'];
 
-const stripProps = (json, props) => _.map(json, item => _.pick(item, props));
+const stripProps = (json: any, props: string[]) => _.map(json, item => _.pick(item, props));
 
-const loadThings = function(root) {
-    const result = {};
+const loadThings = function(root: string) {
+    const result: any = {};
     for (let thing of things) {
         const file = `${thing}.json`;
         const filepath = path.join(root, file);
@@ -27,8 +27,8 @@ const loadThings = function(root) {
 };
 
 
-const loadCards = function(root) {
-    const result = {};
+const loadCards = function(root: string) {
+    const result: any = {};
     const localeRoot = path.join(root, 'pack');
     try {
         fs.mkdirSync(localeRoot);
@@ -48,7 +48,7 @@ const loadCards = function(root) {
                 if (!!fileContents.trim()) {
                     try {
                         json = JSON.parse(fileContents);
-                        json = json.filter(card => !!!card.duplicate_of);
+                        json = json.filter((card: any) => !!!card.duplicate_of);
                         result[`${path.join(file, pack_file)}`] = stripProps(json, ['code', 'flavor', 'name', 'subname', 'customization_text', 'customization_change', 'text', 'traits', 'back_name', 'back_flavor', 'back_text', 'slot']);
                     } catch (error1) {
                         error = error1;
@@ -75,8 +75,8 @@ const loadCards = function(root) {
     return result;
 };
 
-const merge_data = function(defaultLocale, locale) {
-    const result = {};
+const merge_data = function(defaultLocale: { [x: string]: any; }, locale: { [x: string]: any; }) {
+    const result: any = {};
     for (let file of _.union(_.keys(defaultLocale), _.keys(locale))) {
         result[file] = _(_.merge({}, _.keyBy(defaultLocale[file] || {}, 'code'), _.keyBy(locale[file] || {}, 'code'))).values().sortBy('code').value();
     }
