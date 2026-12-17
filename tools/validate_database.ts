@@ -1,4 +1,4 @@
-import type { ValidateFunction, ErrorObject as AJVErrorObject } from "ajv";
+import type { ValidateFunction, ErrorObject as AJVErrorObject, JSONSchemaType } from "ajv";
 
 import { join } from "node:path";
 import { readdir, readFile } from "node:fs/promises";
@@ -131,30 +131,14 @@ async function loadJSONFile(filepath: string, basePath: string): Promise<any> {
     }
 }
 
-async function makeFindErrorsFunction(schemaFilename: string) {
-    const schemaPath = join("schema", schemaFilename);
-
+async function makeFindErrorsFunction(schema: any) {
     let validate: ValidateFunction<unknown>;
 
     try {
-        const schema = await loadJSONFile(
-            schemaPath,
-            ARKHAM_LCG_FILE_DATABASE_BASE_PATH
-        );
         validate = ajv.compile(schema);
     } catch (error) {
-        console.error(
-            styleText(["bold", "red"], "Error"),
-            "Schema error for",
-            schemaPath
-        );
         // @ts-ignore
-        console.error(error.toString());
-        console.error(
-            "The schema at",
-            schemaPath,
-            "needs to be fixed before validation can continue"
-        );
+        console.error(error.message);
         process.exit(1);
     }
 
@@ -527,26 +511,20 @@ const validationErrors: Set<Error> = new Set();
 
 const operationsSynchronize: Promise<any>[] = [];
 
+const allSchemaFilenames = [
+    "card_schema.json",
+    "cycle_schema.json",
+    "faction_schema.json",
+    "pack_schema.json",
+    "type_schema.json",
+    "taboos_schema.json",
+    "game_scenery_translation_schema.json",
+    "translated_card_schema.json",
+]
+
 // Load all schemas
-const [
-    cardSchema,
-    cycleSchema,
-    factionSchema,
-    packSchema,
-    typeSchema,
-    taboosSchema,
-    gameSceneryTranslationSchema,
-    translatedCardSchema
-] = await Promise.all([
-        "card_schema.json",
-        "cycle_schema.json",
-        "faction_schema.json",
-        "pack_schema.json",
-        "type_schema.json",
-        "taboos_schema.json",
-        "game_scenery_translation_schema.json",
-        "translated_card_schema.json",
-    ].map(filename => loadJSONFile(join('schema', filename), ARKHAM_LCG_FILE_DATABASE_BASE_PATH)
+const allSchemas = await Promise.all(
+    allSchemaFilenames.map(filename => loadJSONFile(join('schema', filename), ARKHAM_LCG_FILE_DATABASE_BASE_PATH)
         .catch (error => {
             console.error(
                 styleText(["bold", "red"], "Error"),
@@ -565,7 +543,7 @@ const [
     )
 )
 
-for(const schema of [
+/*const [
     cardSchema,
     cycleSchema,
     factionSchema,
@@ -574,12 +552,12 @@ for(const schema of [
     taboosSchema,
     gameSceneryTranslationSchema,
     translatedCardSchema
-]){
+] = allSchemas*/
+
+
+for(const schema of allSchemas){
     ajv.addSchema(schema)
 }
-
-
-throw `PPP make makeFindErrorsFunction take a schema as argument instead of path`
 
 
 
@@ -592,16 +570,7 @@ const [
     findTaboosSchemaErrors,
     findGameSceneryTranslationsSchemaErrors,
     findTranslatedCardSchemaErrors,
-] = await Promise.all([
-    makeFindErrorsFunction("card_schema.json"),
-    makeFindErrorsFunction("cycle_schema.json"),
-    makeFindErrorsFunction("faction_schema.json"),
-    makeFindErrorsFunction("pack_schema.json"),
-    makeFindErrorsFunction("type_schema.json"),
-    makeFindErrorsFunction("taboos_schema.json"),
-    makeFindErrorsFunction("game_scenery_translation_schema.json"),
-    makeFindErrorsFunction("translated_card_schema.json"),
-]);
+] = await Promise.all(allSchemas.map(makeFindErrorsFunction))
 
 
 
