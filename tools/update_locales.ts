@@ -1,7 +1,6 @@
 //merge data files from default English with each locale found in translations directory
 
-import { mkdir } from 'node:fs/promises';
-import fs from 'fs';
+import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import {join, dirname} from 'node:path';
 import _ from 'lodash';
 
@@ -13,13 +12,13 @@ const things = ['cycles', 'encounters', 'factions', 'packs', 'types', 'subtypes'
 
 const stripProps = (json: any, props: string[]) => _.map(json, item => _.pick(item, props));
 
-const loadThings = function(root: string) {
+const loadThings = async function(root: string) {
     const result: any = {};
     for (let thing of things) {
         const file = `${thing}.json`;
         const filepath = join(root, file);
         try {
-            const json = JSON.parse(fs.readFileSync(filepath, 'utf-8'));
+            const json = JSON.parse(await readFile(filepath, 'utf-8'));
             result[file] = stripProps(json, ["code", "name"]);
         } catch (error) {}
     }
@@ -27,24 +26,24 @@ const loadThings = function(root: string) {
 };
 
 
-const loadCards = function(root: string) {
+const loadCards = async function(root: string) {
     const result: any = {};
     const localeRoot = join(root, 'pack');
     try {
-        fs.mkdirSync(localeRoot);
+        await mkdir(localeRoot);
     } catch (error3) {}
-    const files = fs.readdirSync(localeRoot);
+    const files = await readdir(localeRoot);
     for (let file of files) {
         var error, fileContents, json;
         if (file.endsWith('.DS_Store')) { continue; }
 
-        const stat = fs.statSync(join(localeRoot, file));
-        if (stat.isDirectory()) {
-            const pack_files = fs.readdirSync(join(localeRoot, file));
+        const s = await stat(join(localeRoot, file));
+        if (s.isDirectory()) {
+            const pack_files = await readdir(join(localeRoot, file));
             for (let pack_file of pack_files) {
                 if (!pack_file.endsWith('.json')) { continue; }
                 //console.log "Reading #{path.join(localeRoot, file, pack_file)}"
-                fileContents = fs.readFileSync(join(localeRoot, file, pack_file), 'utf-8');
+                fileContents = await readFile(join(localeRoot, file, pack_file), 'utf-8');
                 if (!!fileContents.trim()) {
                     try {
                         json = JSON.parse(fileContents);
@@ -59,7 +58,7 @@ const loadCards = function(root: string) {
             }
         } else {
             //console.log "Reading regular #{path.join(localeRoot, file)}"
-            fileContents = fs.readFileSync(join(localeRoot, file), 'utf-8');
+            fileContents = await readFile(join(localeRoot, file), 'utf-8');
             if (!!fileContents.trim()) {
                 try {
                     json = JSON.parse(fileContents);
@@ -86,15 +85,16 @@ const merge_data = function(defaultLocale: { [x: string]: any; }, locale: { [x: 
 const things_en = loadThings(arkhamDatabaseRootPath);
 const cards_en = loadCards(arkhamDatabaseRootPath);
 
-const codes = fs.readdirSync(i18nDir);
+const codes = await readdir(i18nDir);
 for (let code of codes) {
-    if ((locale == null) || (code === locale)) {var file, target;
+    if ((locale == null) || (code === locale)) {
+        var file, target;
     
         console.log(`Updating locale '${code}'...`);
         const localeRoot = join(i18nDir, code);
 
-        const l_things = loadThings(localeRoot);
-        const l_cards = loadCards(localeRoot);
+        const l_things = await loadThings(localeRoot);
+        const l_cards = await loadCards(localeRoot);
 
         const m_things = merge_data(things_en, l_things);
         const m_cards = merge_data(cards_en, l_cards);
@@ -103,7 +103,7 @@ for (let code of codes) {
             target = join(localeRoot, file);
             await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_things[file], m_things[file])) {
-                fs.writeFileSync(target, JSON.stringify(m_things[file], null, 4)+"\n");
+                await writeFile(target, JSON.stringify(m_things[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
             }
         }
@@ -112,7 +112,7 @@ for (let code of codes) {
             target = join(localeRoot, 'pack', file);
             await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_cards[file], m_cards[file])) {
-                fs.writeFileSync(target, JSON.stringify(m_cards[file], null, 4)+"\n");
+                await writeFile(target, JSON.stringify(m_cards[file], null, 4)+"\n");
                 console.log(`Written ${target}`);
             }
         }
