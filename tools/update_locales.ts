@@ -86,10 +86,9 @@ const things_en = loadThings(arkhamDatabaseRootPath);
 const cards_en = loadCards(arkhamDatabaseRootPath);
 
 const codes = await readdir(i18nDir);
+
 for (let code of codes) {
-    if ((locale == null) || (code === locale)) {
-        var file, target;
-    
+    if ((locale == null) || (code === locale)) {    
         console.log(`Updating locale '${code}'...`);
         const localeRoot = join(i18nDir, code);
 
@@ -99,8 +98,8 @@ for (let code of codes) {
         const m_things = merge_data(things_en, l_things);
         const m_cards = merge_data(cards_en, l_cards);
 
-        for (file of _.keys(m_things)) {
-            target = join(localeRoot, file);
+        for (const file of _.keys(m_things)) {
+            let target = join(localeRoot, file);
             await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_things[file], m_things[file])) {
                 await writeFile(target, JSON.stringify(m_things[file], null, 4)+"\n");
@@ -108,8 +107,8 @@ for (let code of codes) {
             }
         }
 
-        for (file of _.keys(m_cards)) {
-            target = join(localeRoot, 'pack', file);
+        for (const file of _.keys(m_cards)) {
+            let target = join(localeRoot, 'pack', file);
             await mkdir(dirname(target), {recursive: true});
             if (!_.isEqual(l_cards[file], m_cards[file])) {
                 await writeFile(target, JSON.stringify(m_cards[file], null, 4)+"\n");
