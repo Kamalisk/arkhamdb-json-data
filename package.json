@@ -4,7 +4,7 @@
     "description": "",
     "type": "module",
     "scripts": {
-        "update-locales": "node tools/update_locales.js",
+        "update-locales": "node tools/update_locales.ts",
         "prettier": "prettier --write \"**/*.json\"",
         "prettier:check": "prettier --check \"**/*.json\"",
         "test": "echo \"Error: no test specified\" && exit 1"
@@ -15,10 +15,10 @@
     "author": "",
     "dependencies": {
         "ajv": "8.20.0",
-        "lodash": "^4.17.21",
-        "mkdirp": "^0.5.1"
+        "lodash": "^4.17.21"
     },
     "devDependencies": {
+        "@types/lodash": "4.17.28",
         "@types/node": "26.6.6",
         "husky": ">=4",
         "lint-staged": ">=10",
