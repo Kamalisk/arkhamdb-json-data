@@ -1,0 +1,112 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://arkham-horror-lcg-schemas.invalid/schema/taboos_schema.json",
+    "type": "array",
+    "items": { "$ref": "#/$defs/taboo" },
+    "$defs": {
+        "taboo": {
+            "type": "object",
+            "required": ["code", "name", "active", "date_start"],
+            "additionalProperties": false,
+            "properties": {
+                "id": {
+                    "type": "number"
+                },
+                "code": {
+                    "minLength": 1,
+                    "type": "string"
+                },
+                "name": {
+                    "minLength": 1,
+                    "type": "string"
+                },
+                "active": {
+                    "const": 1
+                },
+                "date_start": {
+                    "type": "string"
+                },
+                "cards": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": ["code"],
+                        "additionalProperties": false,
+                        "properties": {
+                            "code": {
+                                "$ref": "/schema/card_schema.json#/$defs/card_code"
+                            },
+                            "xp": {
+                                "type": "number"
+                            },
+                            "exceptional": {
+                                "oneOf": [
+                                    {"type": "boolean"},
+                                    {"const": 1}
+                                ]
+                                
+                            },
+                            "deck_limit": {
+                                "type": "number"
+                            },
+                            "deck_options": {
+                                "$comment": "Copied from card_schema.json. Maybe later make a $ref.",
+                                "oneOf": [
+                                    {"type": "array"},
+                                    {"const": "null"}
+                                ]
+                            },
+                            "deck_requirements": {
+                                "$comment": "Different from the one in card_schema.json. Maybe merge them one day?",
+                                "oneOf": [
+                                    {
+                                        "type": "object",
+                                        "properties": {
+                                            "size": {
+                                                "type": "number"
+                                            }
+                                        }
+                                    }
+                                ]
+                            },
+                            "text": {
+                                "type": "string",
+                                "minLength": 1
+                            },
+                            "replacement_text": {
+                                "type": "string",
+                                "minLength": 1
+                            },
+                            "customization_options": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "xp": {
+                                            "type": "number"
+                                        },
+                                        "text_change": {
+                                            "type": "string"
+                                        },
+                                        "deck_limit": {
+                                            "type": "number"
+                                        },
+                                        "position": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            "customization_text": {
+                                "type": "string"
+                            },
+                            "customization_change": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
